@@ -950,6 +950,20 @@
   .ex-body .ex-x{display:block; padding:1px 0 1px 2px; color:#cfc6b6;}
   .ex-body .ex-x:last-child{padding-bottom:0;}
 
+  /* ---------- STANCE ATLAS FINDER ---------- */
+  .at-inputs{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:10px 0 14px;}
+  .at-field.wide{grid-column:1 / -1;}
+  .at-field label{display:block; font-family:var(--font-mono); font-size:10px; letter-spacing:0.08em; color:var(--gold); margin-bottom:4px;}
+  .at-field input,.at-field select{
+    width:100%; box-sizing:border-box;
+    background:var(--bg); color:var(--cream);
+    border:1px solid var(--line); border-radius:0;
+    padding:10px 10px; font-size:16px; font-family:var(--font-mono);
+  }
+  .at-out .at-row{display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px solid var(--line); font-size:13px;}
+  .at-out .at-row b{color:var(--gold-bright); font-weight:600;}
+  .at-out .at-row span{color:#d0c8b8; text-align:right; font-family:var(--font-mono);}
+
   /* ---------- FOOTER ---------- */
   footer{
     margin-top:40px;
@@ -1036,6 +1050,10 @@
     <span class="folder-name">Sugar Ray Robinson</span>
     <span class="folder-sub">The original — Balance · Short left hook · Safety lead · Training week</span>
   </button>
+  <button class="folder-tab" data-folder="stanceatlas">
+    <span class="folder-name">Stance Atlas</span>
+    <span class="folder-sub">Old-school blueprint · Angles · Distances · Rear heel · All fighters</span>
+  </button>
 </nav>
 
 <div class="wrap">
@@ -1074,7 +1092,7 @@
           <polygon points="110,4 104,14 116,14" class="fill-muted-dim"/>
           <text x="110" y="42" text-anchor="middle" class="svg-lbl fill-muted" font-size="9">OPPONENT</text>
           <line x1="110" y1="50" x2="110" y2="198" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3"/>
-          <ellipse cx="85" cy="80" rx="14" ry="27" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-6 85 80)"/>
+          <ellipse cx="85" cy="80" rx="14" ry="27" class="fill-none stroke-gold" stroke-width="2" transform="rotate(6 85 80)"/>
           <text x="85" y="84" text-anchor="middle" class="svg-lbl fill-gold" font-size="11">L</text>
           <ellipse cx="142" cy="150" rx="13" ry="25" class="fill-none stroke-red" stroke-width="2" transform="rotate(48 142 150)"/>
           <text x="142" y="154" text-anchor="middle" class="svg-lbl fill-red" font-size="11">R</text>
@@ -1157,17 +1175,17 @@
 
               <!-- LEAD FOOT -->
               <line x1="58" y1="172" x2="58" y2="130" class="stroke-muted" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
-              <path d="M 58,156 A 16,16 0 0,0 53,157" class="fill-none stroke-gold" stroke-width="1.3"/>
-              <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-20,58,172)"/>
+              <path d="M 58,156 A 16,16 0 0,1 63,157" class="fill-none stroke-gold" stroke-width="1.3"/>
+              <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(20,58,172)"/>
               <text x="58" y="176" text-anchor="middle" class="svg-lbl fill-gold" font-size="10" font-weight="700">L</text>
               <!-- heel-to-toe alignment line, solid through the foot -->
-              <line x1="67" y1="196" x2="49" y2="149" class="stroke-gold" stroke-width="2"/>
+              <line x1="49" y1="195" x2="67" y2="149" class="stroke-gold" stroke-width="2"/>
               <!-- aim line, dashed, toe to opponent's near-side shoulder dot -->
-              <line x1="49" y1="149" x2="114" y2="31" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
-              <circle cx="49" cy="149" r="3" class="fill-gold"/>
-              <circle cx="67" cy="196" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
-              <text x="43" y="143" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
-              <text x="72" y="202" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
+              <line x1="67" y1="149" x2="114" y2="31" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
+              <circle cx="67" cy="149" r="3" class="fill-gold"/>
+              <circle cx="49" cy="195" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
+              <text x="73" y="144" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
+              <text x="44" y="201" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
               <text x="58" y="248" text-anchor="middle" class="svg-lbl fill-gold" font-size="14" font-weight="700">15–20°</text>
 
               <!-- STANCE WIDTH INDICATOR -->
@@ -1197,7 +1215,7 @@
               <div class="fp-foot-block lead">
                 <h5>LEAD FOOT (L)</h5>
                 <div class="fp-degree">15–20°</div>
-                <p>Points slightly outward from the direct line to your opponent. Toes angle toward their <b style="color:var(--gold-bright);">lead (left) shoulder</b> — not their nose, not their hip.</p>
+                <p>Turned slightly in from the direct line to your opponent. Toes angle toward their <b style="color:var(--gold-bright);">lead (left) shoulder</b> — not their nose, not their hip.</p>
                 <p>Heel is grounded but light. Ball of foot carries most pressure. This foot is your pivot point — the jab fires off it, the check hook pivots on it.</p>
               </div>
               <div class="fp-foot-block rear">
@@ -2082,7 +2100,7 @@
           <polygon points="110,4 104,14 116,14" class="fill-muted-dim"/>
           <text x="110" y="42" text-anchor="middle" class="svg-lbl fill-muted" font-size="9">OPPONENT</text>
           <line x1="110" y1="50" x2="110" y2="198" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3"/>
-          <ellipse cx="88" cy="95" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" stroke-dasharray="1,2" transform="rotate(-6 88 95)"/>
+          <ellipse cx="88" cy="95" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" stroke-dasharray="1,2" transform="rotate(6 88 95)"/>
           <text x="88" y="99" text-anchor="middle" class="svg-lbl fill-gold" font-size="11">L</text>
           <ellipse cx="135" cy="140" rx="13" ry="22" class="fill-none stroke-red" stroke-width="2" stroke-dasharray="1,2" transform="rotate(45 135 140)"/>
           <text x="135" y="144" text-anchor="middle" class="svg-lbl fill-red" font-size="11">R</text>
@@ -2167,15 +2185,15 @@
 
                 <!-- LEAD FOOT -->
                 <line x1="58" y1="172" x2="58" y2="130" class="stroke-muted" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
-                <path d="M 58,156 A 16,16 0 0,0 53,157" class="fill-none stroke-gold" stroke-width="1.3"/>
-                <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-20,58,172)"/>
+                <path d="M 58,156 A 16,16 0 0,1 63,157" class="fill-none stroke-gold" stroke-width="1.3"/>
+                <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(20,58,172)"/>
                 <text x="58" y="176" text-anchor="middle" class="svg-lbl fill-gold" font-size="10" font-weight="700">L</text>
-                <line x1="67" y1="196" x2="49" y2="149" class="stroke-gold" stroke-width="2"/>
-                <line x1="49" y1="149" x2="114" y2="31" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
-                <circle cx="49" cy="149" r="3" class="fill-gold"/>
-                <circle cx="67" cy="196" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
-                <text x="43" y="143" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
-                <text x="72" y="202" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
+                <line x1="49" y1="195" x2="67" y2="149" class="stroke-gold" stroke-width="2"/>
+                <line x1="67" y1="149" x2="114" y2="31" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
+                <circle cx="67" cy="149" r="3" class="fill-gold"/>
+                <circle cx="49" cy="195" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
+                <text x="73" y="144" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
+                <text x="44" y="201" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
                 <text x="58" y="248" text-anchor="middle" class="svg-lbl fill-gold" font-size="14" font-weight="700">15–25°</text>
 
                 <!-- STANCE WIDTH INDICATOR -->
@@ -3010,7 +3028,7 @@
           <polygon points="110,4 104,14 116,14" class="fill-muted-dim"/>
           <text x="110" y="42" text-anchor="middle" class="svg-lbl fill-muted" font-size="9">OPPONENT</text>
           <line x1="110" y1="50" x2="110" y2="198" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3"/>
-          <ellipse cx="95" cy="110" rx="15" ry="24" class="fill-none stroke-gold" stroke-width="2.5" transform="rotate(-4 95 110)"/>
+          <ellipse cx="95" cy="110" rx="15" ry="24" class="fill-none stroke-gold" stroke-width="2.5" transform="rotate(4 95 110)"/>
           <text x="95" y="114" text-anchor="middle" class="svg-lbl fill-gold" font-size="11">L</text>
           <ellipse cx="130" cy="150" rx="13" ry="22" class="fill-none stroke-red" stroke-width="2.5" transform="rotate(35 130 150)"/>
           <text x="130" y="154" text-anchor="middle" class="svg-lbl fill-red" font-size="11">R</text>
@@ -3093,16 +3111,16 @@
 
                 <!-- LEAD FOOT — more square (Duran) -->
                 <line x1="58" y1="172" x2="58" y2="130" class="stroke-muted" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
-                <path d="M 58,156 A 16,16 0 0,0 54,157" class="fill-none stroke-gold" stroke-width="1.3"/>
-                <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-13,58,172)"/>
+                <path d="M 58,156 A 16,16 0 0,1 62,156" class="fill-none stroke-gold" stroke-width="1.3"/>
+                <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(13,58,172)"/>
                 <text x="58" y="176" text-anchor="middle" class="svg-lbl fill-gold" font-size="10" font-weight="700">L</text>
-                <line x1="64" y1="196" x2="52" y2="148" class="stroke-gold" stroke-width="2"/>
+                <line x1="52" y1="196" x2="64" y2="148" class="stroke-gold" stroke-width="2"/>
                 <!-- aim line, dashed, toe to opponent's center/head dot — Duran points central, not at a shoulder -->
-                <line x1="52" y1="148" x2="100" y2="21" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
-                <circle cx="52" cy="148" r="3" class="fill-gold"/>
-                <circle cx="64" cy="196" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
-                <text x="46" y="142" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
-                <text x="69" y="202" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
+                <line x1="64" y1="148" x2="100" y2="21" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
+                <circle cx="64" cy="148" r="3" class="fill-gold"/>
+                <circle cx="52" cy="196" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
+                <text x="70" y="143" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
+                <text x="47" y="202" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
                 <text x="58" y="248" text-anchor="middle" class="svg-lbl fill-gold" font-size="14" font-weight="700">10–15°</text>
 
                 <!-- STANCE WIDTH INDICATOR -->
@@ -4174,7 +4192,7 @@
           <polygon points="110,4 104,14 116,14" class="fill-muted-dim"/>
           <text x="110" y="42" text-anchor="middle" class="svg-lbl fill-muted" font-size="9">TALLER OPPONENT</text>
           <line x1="110" y1="50" x2="110" y2="198" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3"/>
-          <ellipse cx="90" cy="100" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-8 90 100)"/>
+          <ellipse cx="90" cy="100" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" transform="rotate(8 90 100)"/>
           <text x="90" y="104" text-anchor="middle" class="svg-lbl fill-gold" font-size="11">L</text>
           <ellipse cx="132" cy="148" rx="13" ry="22" class="fill-none stroke-red" stroke-width="2" transform="rotate(40 132 148)"/>
           <text x="132" y="152" text-anchor="middle" class="svg-lbl fill-red" font-size="11">R</text>
@@ -4246,16 +4264,16 @@
 
             <!-- LEAD FOOT -->
             <line x1="58" y1="172" x2="58" y2="130" class="stroke-muted" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
-            <path d="M 58,156 A 16,16 0 0,0 53,157" class="fill-none stroke-gold" stroke-width="1.3"/>
-            <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-20,58,172)"/>
+            <path d="M 58,156 A 16,16 0 0,1 63,157" class="fill-none stroke-gold" stroke-width="1.3"/>
+            <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(20,58,172)"/>
             <text x="58" y="176" text-anchor="middle" class="svg-lbl fill-gold" font-size="10" font-weight="700">L</text>
-            <line x1="67" y1="196" x2="49" y2="149" class="stroke-gold" stroke-width="2"/>
+            <line x1="49" y1="195" x2="67" y2="149" class="stroke-gold" stroke-width="2"/>
             <!-- aim line, dashed, toe to opponent's chin/head dot — Sims aims high, at the chin -->
-            <line x1="49" y1="149" x2="100" y2="21" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
-            <circle cx="49" cy="149" r="3" class="fill-gold"/>
-            <circle cx="67" cy="196" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
-            <text x="43" y="143" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
-            <text x="72" y="202" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
+            <line x1="67" y1="149" x2="100" y2="21" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
+            <circle cx="67" cy="149" r="3" class="fill-gold"/>
+            <circle cx="49" cy="195" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
+            <text x="73" y="144" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
+            <text x="44" y="201" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
             <text x="58" y="248" text-anchor="middle" class="svg-lbl fill-gold" font-size="14" font-weight="700">15–20°</text>
 
             <!-- STANCE WIDTH INDICATOR -->
@@ -4483,7 +4501,7 @@
           <text x="110" y="42" text-anchor="middle" class="svg-lbl fill-muted" font-size="9">OPPONENT</text>
           <line x1="110" y1="50" x2="110" y2="198" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3"/>
           <!-- Lead foot — well bladed, 20° outward -->
-          <ellipse cx="92" cy="100" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-8 92 100)"/>
+          <ellipse cx="92" cy="100" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" transform="rotate(8 92 100)"/>
           <text x="92" y="104" text-anchor="middle" class="svg-lbl fill-gold" font-size="11">L</text>
           <!-- Rear foot — 40° outward, slightly outside -->
           <ellipse cx="136" cy="148" rx="13" ry="22" class="fill-none stroke-red" stroke-width="2" transform="rotate(44 136 148)"/>
@@ -4501,7 +4519,7 @@
           <text x="110" y="42" text-anchor="middle" class="svg-lbl fill-muted" font-size="9">OPPONENT</text>
           <line x1="110" y1="50" x2="110" y2="198" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3"/>
           <!-- Lead foot — much more square, toes nearly forward -->
-          <ellipse cx="95" cy="108" rx="14" ry="22" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-2 95 108)"/>
+          <ellipse cx="95" cy="108" rx="14" ry="22" class="fill-none stroke-gold" stroke-width="2" transform="rotate(2 95 108)"/>
           <text x="95" y="112" text-anchor="middle" class="svg-lbl fill-gold" font-size="11">L</text>
           <!-- Rear foot — also more square -->
           <ellipse cx="128" cy="142" rx="13" ry="22" class="fill-none stroke-red" stroke-width="2" transform="rotate(24 128 142)"/>
@@ -4586,17 +4604,17 @@
 
                 <!-- LEAD FOOT — bladed (solid) -->
                 <line x1="58" y1="172" x2="58" y2="130" class="stroke-muted" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
-                <path d="M 58,156 A 16,16 0 0,0 53,157" class="fill-none stroke-gold" stroke-width="1.3"/>
-                <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-20,58,172)"/>
+                <path d="M 58,156 A 16,16 0 0,1 63,157" class="fill-none stroke-gold" stroke-width="1.3"/>
+                <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(20,58,172)"/>
                 <!-- Ghost squared lead foot -->
-                <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="1" stroke-dasharray="3,2" opacity="0.4" transform="rotate(-13,58,172)"/>
+                <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="1" stroke-dasharray="3,2" opacity="0.4" transform="rotate(13,58,172)"/>
                 <text x="58" y="176" text-anchor="middle" class="svg-lbl fill-gold" font-size="10" font-weight="700">L</text>
-                <line x1="67" y1="196" x2="49" y2="149" class="stroke-gold" stroke-width="2"/>
-                <line x1="49" y1="149" x2="114" y2="31" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
-                <circle cx="49" cy="149" r="3" class="fill-gold"/>
-                <circle cx="67" cy="196" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
-                <text x="43" y="143" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
-                <text x="72" y="202" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
+                <line x1="49" y1="195" x2="67" y2="149" class="stroke-gold" stroke-width="2"/>
+                <line x1="67" y1="149" x2="114" y2="31" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
+                <circle cx="67" cy="149" r="3" class="fill-gold"/>
+                <circle cx="49" cy="195" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
+                <text x="73" y="144" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
+                <text x="44" y="201" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
                 <text x="58" y="248" text-anchor="middle" class="svg-lbl fill-gold" font-size="14" font-weight="700">18–22°</text>
 
                 <!-- STANCE WIDTH INDICATOR -->
@@ -4946,7 +4964,7 @@
           <text x="110" y="42" text-anchor="middle" class="svg-lbl fill-muted" font-size="9">OPPONENT</text>
           <line x1="110" y1="50" x2="110" y2="198" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3"/>
           <!-- Lead foot — well bladed (inside fighter, can be slightly wider) -->
-          <ellipse cx="90" cy="100" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-10 90 100)"/>
+          <ellipse cx="90" cy="100" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" transform="rotate(10 90 100)"/>
           <text x="90" y="104" text-anchor="middle" class="svg-lbl fill-gold" font-size="11">L</text>
           <!-- Rear foot — 40-45° outward -->
           <ellipse cx="134" cy="150" rx="13" ry="22" class="fill-none stroke-red" stroke-width="2" transform="rotate(42 134 150)"/>
@@ -5012,17 +5030,17 @@
 
                 <!-- LEAD FOOT — heavily bladed (Toney) -->
                 <line x1="58" y1="172" x2="58" y2="130" class="stroke-muted" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
-                <path d="M 58,156 A 16,16 0 0,0 51,157" class="fill-none stroke-gold" stroke-width="1.3"/>
-                <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-24,58,172)"/>
+                <path d="M 58,156 A 16,16 0 0,1 62,157" class="fill-none stroke-gold" stroke-width="1.3"/>
+                <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(15,58,172)"/>
                 <text x="58" y="176" text-anchor="middle" class="svg-lbl fill-gold" font-size="10" font-weight="700">L</text>
-                <line x1="68" y1="195" x2="48" y2="149" class="stroke-gold" stroke-width="2"/>
-                <!-- aim line, dashed, toe to opponent's far-side dot — Toney points at rear hip, NOT lead shoulder -->
-                <line x1="48" y1="149" x2="86" y2="31" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
-                <circle cx="48" cy="149" r="3" class="fill-gold"/>
-                <circle cx="68" cy="195" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
-                <text x="42" y="143" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
-                <text x="73" y="201" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
-                <text x="58" y="248" text-anchor="middle" class="svg-lbl fill-gold" font-size="14" font-weight="700">20–25°</text>
+                <line x1="52" y1="196" x2="64" y2="148" class="stroke-gold" stroke-width="2"/>
+                <!-- aim line, dashed, toe to the opponent's center dot — Toney: lead toe at the opponent, the blade comes from the rear foot and hips -->
+                <line x1="64" y1="148" x2="100" y2="21" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
+                <circle cx="64" cy="148" r="3" class="fill-gold"/>
+                <circle cx="52" cy="196" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
+                <text x="70" y="143" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
+                <text x="47" y="202" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
+                <text x="58" y="248" text-anchor="middle" class="svg-lbl fill-gold" font-size="14" font-weight="700">10–20°</text>
 
                 <!-- STANCE WIDTH INDICATOR -->
                 <text x="99" y="104" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5" letter-spacing="0.05em">≈ SHOULDER-WIDTH APART</text>
@@ -5043,14 +5061,14 @@
                 <text x="117" y="227" text-anchor="end" class="svg-lbl fill-red" font-size="7" opacity="0.75">heel</text>
                 <text x="140" y="258" text-anchor="middle" class="svg-lbl fill-red" font-size="14" font-weight="700">45–50°</text>
               </svg>
-              <div class="fp-aim-pill">FRONT FOOT AIMS AT<br>THEIR REAR HIP</div>
+              <div class="fp-aim-pill">FRONT FOOT AIMS AT<br>THE OPPONENT (BLADED BODY)</div>
             </div>
             <div class="fp-detail-col">
               <div class="fp-foot-row">
                 <div class="fp-foot-block lead">
                   <h5>LEAD FOOT (L)</h5>
                   <div class="fp-degree">20–25°</div>
-                  <p>More heavily bladed than most other styles — points toward the opponent's <b style="color:var(--gold-bright);">rear hip</b>, angled well off their centerline. This is what makes the shell's profile a small target.</p>
+                  <p>More heavily bladed than most other styles. The lead foot points at the opponent or turns slightly in, and the extra blade comes from the <b style="color:var(--gold-bright);">rear foot, hips and shoulders</b>. This is what makes the shell's profile a small target.</p>
                   <p>Weight varies constantly here — sometimes more forward when pressing, sometimes shifted back when leaning into a roll. This foot has to handle both jobs.</p>
                 </div>
                 <div class="fp-foot-block rear">
@@ -5063,7 +5081,7 @@
               <div class="fp-width-note"><b>Stance width:</b> Side to side — roughly shoulder-width apart (about 14–18 in / 35–45 cm, depending on your build). Front to back — similar to the standard stagger, about 12–18 in behind the lead foot, but with the extra blade angle noted above. Quick test: jump straight up and land naturally — wherever your feet come down is close to your correct width.</div>
               <ul class="fp-cue-list">
                 <h5>COACHING CUES</h5>
-                <li><b style="color:var(--gold-bright);">"Lead toe points at their rear hip, not their lead shoulder."</b> This is more bladed than Kronk or Leonard — the extra angle is what shrinks your profile enough for the shell to work as intended.</li>
+                <li><b style="color:var(--gold-bright);">"Lead toe at the opponent, body bladed behind it."</b> The foot points straight to slightly in. The extra blade comes from the rear foot, hips and shoulders, and that is what shrinks your profile enough for the shell to work as intended.</li>
                 <li><b style="color:var(--gold-bright);">"Your feet don't move much — your shoulder does."</b> Unlike styles built around constant footwork, the shell's power comes from staying relatively planted and using shoulder rotation. Don't over-shuffle; let the roll do the defensive work.</li>
                 <li><b style="color:var(--gold-bright);">"Check your rear foot angle before every roll."</b> The wider rear angle (45–50°) gives you the base to lean back into the roll without losing balance. If that rear foot drifts too square, the roll becomes wobbly.</li>
                 <li><b style="color:var(--gold-bright);">"Forward pressure still respects the blade."</b> Even when walking opponents down, don't square your feet up to charge — keep the bladed foot angles. Pressure in this system comes from small steps, not a square-on march.</li>
@@ -5342,7 +5360,7 @@
           <polygon points="110,4 104,14 116,14" class="fill-muted-dim"/>
           <text x="110" y="42" text-anchor="middle" class="svg-lbl fill-muted" font-size="9">OPPONENT</text>
           <line x1="110" y1="50" x2="110" y2="198" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3"/>
-          <ellipse cx="132" cy="100" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" transform="rotate(14 132 100)"/>
+          <ellipse cx="132" cy="100" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-14 132 100)"/>
           <text x="132" y="103" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5">LEAD</text>
           <ellipse cx="86" cy="152" rx="13" ry="22" class="fill-none stroke-red" stroke-width="2" transform="rotate(-44 86 152)"/>
           <text x="86" y="155" text-anchor="middle" class="svg-lbl fill-red" font-size="7.5">REAR</text>
@@ -5414,14 +5432,14 @@
         </svg></div>
       <div class="diagram-card"><h4>THE LEAD-FOOT BATTLE</h4><svg viewBox="0 0 220 230" class="stance-svg" role="img" aria-label="Southpaw versus orthodox lead foot battle">
           <text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="8.5">ORTHODOX OPPONENT</text>
-          <ellipse cx="118" cy="60" rx="11" ry="19" class="fill-none stroke-muted" stroke-width="2" transform="rotate(-15 118 60)"/>
+          <ellipse cx="118" cy="60" rx="11" ry="19" class="fill-none stroke-muted" stroke-width="2" transform="rotate(15 118 60)"/>
           <text x="118" y="63" text-anchor="middle" class="svg-lbl fill-muted" font-size="7">LEAD</text>
           <ellipse cx="82" cy="40" rx="10" ry="17" class="fill-none stroke-muted" stroke-width="2" transform="rotate(43 82 40)"/>
           <line x1="118" y1="84" x2="118" y2="226" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3"/>
-          <ellipse cx="102" cy="150" rx="13" ry="22" class="fill-none stroke-gold" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.5" transform="rotate(15 102 150)"/>
+          <ellipse cx="102" cy="150" rx="13" ry="22" class="fill-none stroke-gold" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.5" transform="rotate(-15 102 150)"/>
           <line x1="92" y1="140" x2="112" y2="160" class="stroke-red" stroke-width="2"/>
           <line x1="112" y1="140" x2="92" y2="160" class="stroke-red" stroke-width="2"/>
-          <ellipse cx="146" cy="150" rx="13" ry="22" class="fill-none stroke-gold" stroke-width="2" transform="rotate(15 146 150)"/>
+          <ellipse cx="146" cy="150" rx="13" ry="22" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-15 146 150)"/>
           <text x="146" y="153" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5">LEAD</text>
           <ellipse cx="90" cy="196" rx="12" ry="20" class="fill-none stroke-red" stroke-width="2" transform="rotate(-43 90 196)"/>
           <text x="90" y="199" text-anchor="middle" class="svg-lbl fill-red" font-size="7.5">REAR</text>
@@ -5475,15 +5493,15 @@
 
               <!-- LEAD FOOT (RIGHT) -->
               <line x1="142" y1="172" x2="142" y2="130" class="stroke-muted" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
-              <path d="M 142,156 A 16,16 0 0,1 146,157" class="fill-none stroke-gold" stroke-width="1.3"/>
-              <ellipse cx="142" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(15,142,172)"/>
+              <path d="M 142,156 A 16,16 0 0,0 138,157" class="fill-none stroke-gold" stroke-width="1.3"/>
+              <ellipse cx="142" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-15,142,172)"/>
               <text x="142" y="175" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">LEAD</text>
-              <line x1="136" y1="196" x2="148" y2="148" class="stroke-gold" stroke-width="2"/>
-              <line x1="148" y1="148" x2="100" y2="21" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
-              <circle cx="148" cy="148" r="3" class="fill-gold"/>
-              <circle cx="136" cy="196" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
-              <text x="154" y="142" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
-              <text x="131" y="202" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
+              <line x1="148" y1="196" x2="136" y2="148" class="stroke-gold" stroke-width="2"/>
+              <line x1="136" y1="148" x2="100" y2="21" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
+              <circle cx="136" cy="148" r="3" class="fill-gold"/>
+              <circle cx="148" cy="196" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
+              <text x="130" y="143" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
+              <text x="153" y="202" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
               <text x="142" y="248" text-anchor="middle" class="svg-lbl fill-gold" font-size="14" font-weight="700">10–20°</text>
 
               <!-- STANCE WIDTH INDICATOR -->
@@ -5864,7 +5882,7 @@
 <line x1="68.2" y1="58.3" x2="95.8" y2="97.7" class="stroke-cream" stroke-width="3" stroke-linecap="round"/>
 <circle cx="68.2" cy="58.3" r="4" class="fill-gold"/><circle cx="95.8" cy="97.7" r="4" class="fill-red"/>
 <circle cx="82" cy="78" r="7" class="fill-none stroke-cream" stroke-width="1.5"/>
-<ellipse cx="64.0" cy="122" rx="6.5" ry="12" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-15 64.0 122)"/>
+<ellipse cx="64.0" cy="122" rx="6.5" ry="12" class="fill-none stroke-gold" stroke-width="2" transform="rotate(15 64.0 122)"/>
 <ellipse cx="100.0" cy="158" rx="6" ry="11" class="fill-none stroke-red" stroke-width="2" transform="rotate(43 100.0 158)"/>
 <text x="82" y="42" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">BLADED</text>
 <text x="82" y="53" text-anchor="middle" class="svg-lbl fill-muted" font-size="7">shoulders turned about 55°</text>
@@ -5875,7 +5893,7 @@
 <line x1="224.0" y1="78.0" x2="272.0" y2="78.0" class="stroke-cream" stroke-width="3" stroke-linecap="round"/>
 <circle cx="224.0" cy="78.0" r="4" class="fill-gold"/><circle cx="272.0" cy="78.0" r="4" class="fill-red"/>
 <circle cx="248" cy="78" r="7" class="fill-none stroke-cream" stroke-width="1.5"/>
-<ellipse cx="230.0" cy="122" rx="6.5" ry="12" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-15 230.0 122)"/>
+<ellipse cx="230.0" cy="122" rx="6.5" ry="12" class="fill-none stroke-gold" stroke-width="2" transform="rotate(15 230.0 122)"/>
 <ellipse cx="266.0" cy="158" rx="6" ry="11" class="fill-none stroke-red" stroke-width="2" transform="rotate(43 266.0 158)"/>
 <text x="248" y="42" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">SQUARED</text>
 <text x="248" y="53" text-anchor="middle" class="svg-lbl fill-muted" font-size="7">shoulders square on</text>
@@ -5899,7 +5917,7 @@
 <circle cx="35" cy="38" r="3.5" class="fill-muted"/><circle cx="75" cy="38" r="3.5" class="fill-muted"/>
 <line x1="35" y1="44" x2="35" y2="176" class="stroke-muted" stroke-width="1" stroke-dasharray="2,3"/>
 <line x1="75" y1="44" x2="75" y2="176" class="stroke-muted" stroke-width="1" stroke-dasharray="2,3"/>
-<ellipse cx="39.0" cy="108" rx="6.5" ry="12" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-15 39.0 108)"/>
+<ellipse cx="39.0" cy="108" rx="6.5" ry="12" class="fill-none stroke-gold" stroke-width="2" transform="rotate(15 39.0 108)"/>
 <ellipse cx="71.0" cy="146" rx="6" ry="11" class="fill-none stroke-red" stroke-width="2" transform="rotate(43 71.0 146)"/>
 <line x1="39.0" y1="186" x2="71.0" y2="186" class="stroke-gold" stroke-width="1.3"/>
 <line x1="39.0" y1="182" x2="39.0" y2="190" class="stroke-gold" stroke-width="1.3"/>
@@ -5912,7 +5930,7 @@
 <circle cx="145" cy="38" r="3.5" class="fill-muted"/><circle cx="185" cy="38" r="3.5" class="fill-muted"/>
 <line x1="145" y1="44" x2="145" y2="176" class="stroke-muted" stroke-width="1" stroke-dasharray="2,3"/>
 <line x1="185" y1="44" x2="185" y2="176" class="stroke-muted" stroke-width="1" stroke-dasharray="2,3"/>
-<ellipse cx="145.0" cy="108" rx="6.5" ry="12" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-15 145.0 108)"/>
+<ellipse cx="145.0" cy="108" rx="6.5" ry="12" class="fill-none stroke-gold" stroke-width="2" transform="rotate(15 145.0 108)"/>
 <ellipse cx="185.0" cy="143" rx="6" ry="11" class="fill-none stroke-red" stroke-width="2" transform="rotate(43 185.0 143)"/>
 <line x1="145.0" y1="186" x2="185.0" y2="186" class="stroke-gold" stroke-width="1.3"/>
 <line x1="145.0" y1="182" x2="145.0" y2="190" class="stroke-gold" stroke-width="1.3"/>
@@ -5925,7 +5943,7 @@
 <circle cx="255" cy="38" r="3.5" class="fill-muted"/><circle cx="295" cy="38" r="3.5" class="fill-muted"/>
 <line x1="255" y1="44" x2="255" y2="176" class="stroke-muted" stroke-width="1" stroke-dasharray="2,3"/>
 <line x1="295" y1="44" x2="295" y2="176" class="stroke-muted" stroke-width="1" stroke-dasharray="2,3"/>
-<ellipse cx="248.0" cy="108" rx="6.5" ry="12" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-15 248.0 108)"/>
+<ellipse cx="248.0" cy="108" rx="6.5" ry="12" class="fill-none stroke-gold" stroke-width="2" transform="rotate(15 248.0 108)"/>
 <ellipse cx="302.0" cy="157" rx="6" ry="11" class="fill-none stroke-red" stroke-width="2" transform="rotate(43 302.0 157)"/>
 <line x1="248.0" y1="186" x2="302.0" y2="186" class="stroke-gold" stroke-width="1.3"/>
 <line x1="248.0" y1="182" x2="248.0" y2="190" class="stroke-gold" stroke-width="1.3"/>
@@ -5938,7 +5956,7 @@
 <div class="teach-card"><h4>NARROW-MOBILE — THE OLD-SCHOOL FEEL</h4><ul><li><b style="color:var(--gold-bright);">Width:</b> about 0.8–1.0× shoulder width (13–17 in heel to heel on 17-in shoulders).</li><li><b style="color:var(--gold-bright);">Stagger:</b> 14–18 in.</li><li><b style="color:var(--gold-bright);">Foot angles:</b> lead 10–20°, rear 35–45°.</li><li><b style="color:var(--gold-bright);">Height:</b> upright, knees bent 10–15°, ribs stacked over the hips, shoulders bladed 45–55°.</li><li><b style="color:var(--gold-bright);">Weight:</b> about 50/50 on the balls of the feet, rear heel hovering.</li><li><b style="color:var(--gold-bright);">Rhythm:</b> constant micro-bounce.</li><li><b style="color:var(--gold-bright);">Good for:</b> moving, jabbing, slipping, circling. <b style="color:var(--red);">Weak at:</b> absorbing a push and planting for a heavy shot.</li></ul></div>
 <div class="teach-card"><h4>STANDARD — THE ALL-ROUNDER</h4><ul><li><b style="color:var(--gold-bright);">Width:</b> about 1.0× shoulder width (14–18 in).</li><li><b style="color:var(--gold-bright);">Stagger:</b> 12–18 in.</li><li><b style="color:var(--gold-bright);">Foot angles:</b> lead 15–20°, rear 40–45°.</li><li><b style="color:var(--gold-bright);">Height:</b> knees bent 10–20°, shoulders bladed 30–45°.</li><li><b style="color:var(--gold-bright);">Weight:</b> 50/50 to 55/45, bounce on and off.</li><li><b style="color:var(--gold-bright);">Good for:</b> learning, general work, and switching into either of the other two settings.</li></ul></div>
 <div class="teach-card"><h4>WIDE-STABLE — THE ABSORB-AND-BURST BASE</h4><ul><li><b style="color:var(--gold-bright);">Width:</b> about 1.2–1.4× shoulder width (20–24 in on 17-in shoulders).</li><li><b style="color:var(--gold-bright);">Stagger:</b> 18–24 in.</li><li><b style="color:var(--gold-bright);">Foot angles:</b> lead 15–25°, rear 40–50°.</li><li><b style="color:var(--gold-bright);">Height:</b> lower, knees bent 20–30°.</li><li><b style="color:var(--gold-bright);">Weight:</b> heels nearer the floor, a brief plant to punch.</li><li><b style="color:var(--gold-bright);">Good for:</b> absorbing pressure, explosive entries and heavy shots. <b style="color:var(--red);">Weak at:</b> slower side steps, and tiring if held for rounds.</li><li>Inoue is described using a long, wide base when playing safe, so this setting is a defensive tool as well as a power stance.</li></ul></div>
-<div class="teach-card"><h4>BUILD THE NARROW-MOBILE STANCE IN 6 STEPS</h4><ul><li>1. Measure your shoulder width, outer edge to outer edge, and write it down.</li><li>2. Take your standard stance: heels one shoulder width apart, lead toe turned out 10–20°, rear foot out 35–45°.</li><li>3. Narrow the heel-to-heel gap by about a hand-width (3–4 in), so it sits near 0.8× shoulder width.</li><li>4. If you tip sideways, add an inch or two to the stagger instead of widening the gap.</li><li>5. Blade the shoulders to about 45–55°, tuck the chin behind the lead shoulder, and let the rear heel hover.</li><li>6. Run the test: step in all four directions without adjusting, throw a jab and cross, and check that your heels return to the same marks. If it fails any step, widen by an inch and test again.</li></ul></div>
+<div class="teach-card"><h4>BUILD THE NARROW-MOBILE STANCE IN 6 STEPS</h4><ul><li>1. Measure your shoulder width, outer edge to outer edge, and write it down.</li><li>2. Take your standard stance: heels one shoulder width apart, lead toe turned in 10–20°, rear foot out 35–45°.</li><li>3. Narrow the heel-to-heel gap by about a hand-width (3–4 in), so it sits near 0.8× shoulder width.</li><li>4. If you tip sideways, add an inch or two to the stagger instead of widening the gap.</li><li>5. Blade the shoulders to about 45–55°, tuck the chin behind the lead shoulder, and let the rear heel hover.</li><li>6. Run the test: step in all four directions without adjusting, throw a jab and cross, and check that your heels return to the same marks. If it fails any step, widen by an inch and test again.</li></ul></div>
 <div class="teach-card"><h4>KEEP EACH FOOT THE SAME DISTANCE WHEN YOU MOVE</h4><ul><li><b style="color:var(--gold-bright);">Near foot first.</b> Move the foot closest to the direction you are going, and the other foot follows the same distance.</li><li><b style="color:var(--gold-bright);">Small steps.</b> When bouncing in or out, about two inches per foot.</li><li><b style="color:var(--gold-bright);">Restore the width.</b> The trailing foot comes back to the same marks after every step, so the gap never changes.</li><li><b style="color:var(--gold-bright);">Never cross, never join.</b> The feet do not cross, and they do not come together after a punch.</li><li><b style="color:var(--gold-bright);">Plant a touch wider to punch.</b> Widen an inch or two on each side as you plant, then narrow again. This is a training cue (see the Breathing stance drill).</li></ul></div>
 </div>
 <div class="sb-panel" data-sbpanel="sb-bounce" style="display:none;">
@@ -6286,7 +6304,7 @@
           <polygon points="110,4 104,14 116,14" class="fill-muted-dim"/>
           <text x="110" y="42" text-anchor="middle" class="svg-lbl fill-muted" font-size="9">OPPONENT</text>
           <line x1="110" y1="50" x2="110" y2="198" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3"/>
-          <ellipse cx="88" cy="104" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-18 88 104)"/>
+          <ellipse cx="88" cy="104" rx="14" ry="24" class="fill-none stroke-gold" stroke-width="2" transform="rotate(18 88 104)"/>
           <text x="88" y="107" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5">LEAD</text>
           <circle cx="88" cy="94" r="2.5" class="fill-gold"/>
           <ellipse cx="132" cy="150" rx="13" ry="22" class="fill-none stroke-red" stroke-width="2" transform="rotate(43 132 150)"/>
@@ -6346,9 +6364,9 @@
 <circle cx="55" cy="28" r="3.5" class="fill-muted-dim"/><circle cx="42" cy="36" r="4" class="fill-muted-dim"/><circle cx="68" cy="36" r="4" class="fill-muted-dim"/>
 <text x="55" y="50" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">OPPONENT</text>
 <line x1="55" y1="55" x2="55" y2="172" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>
-<ellipse cx="41" cy="160" rx="8" ry="14" class="fill-none stroke-gold" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.5" transform="rotate(-18 41 160)"/>
+<ellipse cx="41" cy="160" rx="8" ry="14" class="fill-none stroke-gold" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.5" transform="rotate(18 41 160)"/>
 <ellipse cx="71" cy="188" rx="8" ry="14" class="fill-none stroke-red" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.5" transform="rotate(43 71 188)"/>
-<ellipse cx="41" cy="100" rx="8" ry="14" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-18 41 100)"/>
+<ellipse cx="41" cy="100" rx="8" ry="14" class="fill-none stroke-gold" stroke-width="2" transform="rotate(18 41 100)"/>
 <ellipse cx="71" cy="128" rx="8" ry="14" class="fill-none stroke-red" stroke-width="2" transform="rotate(43 71 128)"/>
 <line x1="41.0" y1="146.0" x2="41.0" y2="116.0" class="stroke-muted" stroke-width="1.6"/>
 <polygon points="41.0,110.0 44.5,116.0 37.5,116.0" class="fill-muted-dim"/>
@@ -6360,9 +6378,9 @@
 <circle cx="165" cy="28" r="3.5" class="fill-muted-dim"/><circle cx="152" cy="36" r="4" class="fill-muted-dim"/><circle cx="178" cy="36" r="4" class="fill-muted-dim"/>
 <text x="165" y="50" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">OPPONENT</text>
 <line x1="165" y1="55" x2="165" y2="172" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>
-<ellipse cx="151" cy="160" rx="8" ry="14" class="fill-none stroke-gold" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.5" transform="rotate(-18 151 160)"/>
+<ellipse cx="151" cy="160" rx="8" ry="14" class="fill-none stroke-gold" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.5" transform="rotate(18 151 160)"/>
 <ellipse cx="181" cy="188" rx="8" ry="14" class="fill-none stroke-red" stroke-width="1.2" stroke-dasharray="3,2" opacity="0.5" transform="rotate(43 181 188)"/>
-<ellipse cx="119" cy="98" rx="8" ry="14" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-18 119 98)"/>
+<ellipse cx="119" cy="98" rx="8" ry="14" class="fill-none stroke-gold" stroke-width="2" transform="rotate(18 119 98)"/>
 <ellipse cx="149" cy="126" rx="8" ry="14" class="fill-none stroke-red" stroke-width="2" transform="rotate(43 149 126)"/>
 <line x1="144.6" y1="147.6" x2="126.3" y2="112.2" class="stroke-gold" stroke-width="1.6"/>
 <polygon points="123.6,106.9 129.4,110.6 123.2,113.8" class="fill-gold"/>
@@ -6401,15 +6419,15 @@
               <text x="22" y="76" class="svg-lbl fill-gold" font-size="8.5" letter-spacing="0.05em">LEAD SIDE</text>
               <text x="178" y="76" text-anchor="end" class="svg-lbl fill-red" font-size="8.5" letter-spacing="0.05em">REAR SIDE</text>
               <line x1="58" y1="172" x2="58" y2="130" class="stroke-muted" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
-              <path d="M 58,156 A 16,16 0 0,0 53,157" class="fill-none stroke-gold" stroke-width="1.3"/>
-              <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(-20,58,172)"/>
+              <path d="M 58,156 A 16,16 0 0,1 63,157" class="fill-none stroke-gold" stroke-width="1.3"/>
+              <ellipse cx="58" cy="172" rx="13" ry="25" class="fill-none stroke-gold" stroke-width="2" transform="rotate(20,58,172)"/>
               <text x="58" y="176" text-anchor="middle" class="svg-lbl fill-gold" font-size="10" font-weight="700">L</text>
-              <line x1="67" y1="196" x2="49" y2="149" class="stroke-gold" stroke-width="2"/>
-              <line x1="49" y1="149" x2="114" y2="31" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
-              <circle cx="49" cy="149" r="3" class="fill-gold"/>
-              <circle cx="67" cy="196" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
-              <text x="43" y="143" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
-              <text x="72" y="202" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
+              <line x1="49" y1="195" x2="67" y2="149" class="stroke-gold" stroke-width="2"/>
+              <line x1="67" y1="149" x2="114" y2="31" class="stroke-gold" stroke-width="1.3" stroke-dasharray="3,2"/>
+              <circle cx="67" cy="149" r="3" class="fill-gold"/>
+              <circle cx="49" cy="195" r="3" class="fill-none stroke-gold" stroke-width="1.5"/>
+              <text x="73" y="144" text-anchor="start" class="svg-lbl fill-gold" font-size="7" opacity="0.75">toe</text>
+              <text x="44" y="201" text-anchor="end" class="svg-lbl fill-gold" font-size="7" opacity="0.75">heel</text>
               <text x="58" y="248" text-anchor="middle" class="svg-lbl fill-gold" font-size="14" font-weight="700">15–25°</text>
               <text x="99" y="104" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5" letter-spacing="0.05em">≈ SHOULDER-WIDTH APART</text>
               <line x1="58" y1="110" x2="140" y2="110" class="stroke-muted" stroke-width="1.3"/>
@@ -6434,7 +6452,7 @@
             <div class="fp-foot-block lead">
               <h5>LEAD FOOT (LEFT)</h5>
               <div class="fp-degree">15–25°</div>
-              <p>Points slightly outward toward their <b style="color:var(--gold-bright);">lead shoulder</b>. This is the pivot foot for the hook and for every turn after a punch.</p>
+              <p>Turned slightly in, toward their <b style="color:var(--gold-bright);">lead shoulder</b>. This is the pivot foot for the hook and for every turn after a punch.</p>
               <p>Ball of the foot loaded, heel light but connected. On the safety-lead step it lands forward and slightly to the left.</p>
             </div>
             <div class="fp-foot-block rear">
@@ -6622,6 +6640,615 @@
   </div>
 </div>
 <!-- ===== END FOLDER: SUGAR RAY ROBINSON ===== -->
+
+<!-- ======================================================= -->
+<!-- FOLDER: STANCE ATLAS                                     -->
+<!-- ======================================================= -->
+<div class="folder-panel" data-folder="stanceatlas">
+  <div class="wrap">
+
+    <span class="bout-tag">FOLDER 13 — STANCE ATLAS</span>
+    <div class="technique-header">
+      <h2>Stance<br><span class="accent">Atlas</span></h2>
+      <p class="credit">Old-school blueprint · Foot angles · Distances · The heel–toe line · Rear heel · Every fighter's stance on its own tab</p>
+    </div>
+    <p class="technique-intro">The general old-school stance in full detail, a cue for finding your own distance, a researched answer on whether the rear heel should be flat or raised, and every fighter's stance side by side. The numbers come from a classic college boxing manual, the USA Boxing training manual, biomechanics papers and coaching sources, and the Research tab shows where each one came from and where sources disagree.</p>
+
+    <nav class="day-tabs wrap" id="atTabs" style="position:relative; top:auto; margin-top:14px;">
+      <button class="at-day-tab day-tab active" data-atpanel="at-blueprint"><span class="dt-day">01</span><span class="dt-name">Blueprint</span></button>
+      <button class="at-day-tab day-tab" data-atpanel="at-visual"><span class="dt-day">02</span><span class="dt-name">Visuals</span></button>
+      <button class="at-day-tab day-tab" data-atpanel="at-finder"><span class="dt-day">03</span><span class="dt-name">Finder</span></button>
+      <button class="at-day-tab day-tab" data-atpanel="at-heel"><span class="dt-day">04</span><span class="dt-name">Rear Heel</span></button>
+      <button class="at-day-tab day-tab" data-atpanel="at-fighters"><span class="dt-day">05</span><span class="dt-name">All Fighters</span></button>
+      <button class="at-day-tab day-tab" data-atpanel="at-research"><span class="dt-day">06</span><span class="dt-name">Research</span></button>
+    </nav>
+<div class="at-panel" data-atpanel="at-blueprint" style="display:block;">
+<div class="teach-card"><h4>THE CORRECTION — READ THIS FIRST</h4><ul><li><b style="color:var(--red);">What changed:</b> the earlier fighter folders drew and described the lead foot turned slightly OUT. Most sources, including a college manual compiled from the classic boxing texts, teach it straight to turned IN. Those diagrams and notes have been corrected to match.</li><li><b style="color:var(--gold-bright);">Why it matters:</b> the classic reasoning is that a lead foot turned in keeps the body from squaring up and presents a narrower target, while an outward lead foot squares you toward the opponent and gives a bigger target.</li><li>Sources disagree on the exact amount, so the Atlas gives ranges and tests instead of one magic number.</li></ul></div>
+<div class="teach-card"><h4>THE OLD-SCHOOL STANCE IN ONE VIEW</h4><ul><li><b style="color:var(--gold-bright);">Feet:</b> about shoulder-width apart, lead foot forward, rear foot behind.</li><li><b style="color:var(--gold-bright);">Lead foot:</b> turned in. The classic manual says about 45°; most modern coaches say straight to about 30°.</li><li><b style="color:var(--gold-bright);">Rear foot:</b> turned out about 45° (sources range 35–60°) with the heel raised 1–2 inches.</li><li><b style="color:var(--gold-bright);">Knees:</b> slightly bent, never locked.</li><li><b style="color:var(--gold-bright);">Hips, the slight hinge:</b> the body bent forward a little at the waist, hips level and under the shoulders.</li><li><b style="color:var(--gold-bright);">Body angle:</b> hips about 20–30° and shoulders about 35–45° off square, lead side forward.</li><li><b style="color:var(--gold-bright);">Weight:</b> even, or slightly on the rear leg, on the balls of the feet. The head is no further forward than the lead knee.</li><li><b style="color:var(--gold-bright);">Hands and chin:</b> lead hand between shoulder and eye height about 8–10 in in front of the body, rear fist relaxed at the jaw, elbows down in front of the short ribs, chin tucked tight toward the breastbone.</li></ul></div>
+<div class="teach-card"><h4>THE NUMBERS TO START WITH</h4><ul><li><b style="color:var(--gold-bright);">Gap (side to side, heel to heel):</b> 1.0× shoulder width, about 14–18 in. Range 0.9–1.2×.</li><li><b style="color:var(--gold-bright);">Stagger (front to back, heel to heel):</b> start at the heel–toe line (about 8–11 in). Most coaches land between 12 and 18 in. The classic manual takes one natural walking step, which is longer.</li><li><b style="color:var(--gold-bright);">Lead foot:</b> in 15–30°, up to about 45° in the classic manual.</li><li><b style="color:var(--gold-bright);">Rear foot:</b> out 40–50°, heel up 1–2 in.</li><li><b style="color:var(--gold-bright);">Knees:</b> 10–20° of bend. Torso bent forward 10–15° from the hips.</li><li><b style="color:var(--gold-bright);">Weight:</b> 50/50 to 55/45 on the rear leg.</li><li>These are starting settings. The tests below tell you whether they fit your body.</li></ul></div>
+<div class="teach-card"><h4>FIND YOUR DISTANCE — THE HEEL–TOE LINE CUE</h4><ul><li><b style="color:var(--gold-bright);">1 · Width.</b> Stand square with the feet shoulder-width apart and the toes forward.</li><li><b style="color:var(--gold-bright);">2 · Distance.</b> Step the rear foot straight back until your rear big toe is level with your lead heel. That is the heel–toe line.</li><li><b style="color:var(--gold-bright);">3 · Rear foot.</b> Turn the rear foot out about 45° and lift the heel an inch or two.</li><li><b style="color:var(--gold-bright);">4 · Lead foot.</b> Turn the lead toe in 15–30°, heel light.</li><li><b style="color:var(--gold-bright);">5 · The slight hinge.</b> Let the hips sit back an inch or two, bend forward slightly at the waist, soften both knees, and turn the shoulders 35–45°. Chest over the lead knee.</li><li><b style="color:var(--gold-bright);">6 · Test.</b> Step in all four directions without adjusting the feet. If you tip sideways, lengthen the stagger by an inch or two. If you cannot step, shorten it or narrow the gap.</li></ul></div>
+<div class="teach-card"><h4>HOW TO TEST THE STANCE</h4><ul><li><b style="color:var(--gold-bright);">Shove test.</b> A partner gives a light, quick shove to the front of your shoulders. If you fall backward, the footing is not established.</li><li><b style="color:var(--gold-bright);">Lateral test.</b> Bend forward slightly and shift your weight from side to side. You should stay balanced and keep both feet in place.</li><li><b style="color:var(--gold-bright);">Step test.</b> Step forward, back, left and right without adjusting your feet first.</li><li><b style="color:var(--gold-bright);">Jump test.</b> Jump straight up and land naturally. Where your feet come down is close to your natural width.</li><li><b style="color:var(--gold-bright);">Mirror and side-on video.</b> Check the lead toe, the rear heel and the head against the lead-knee line.</li></ul></div>
+<div class="teach-card"><h4>TWO OTHER WAYS COACHES DEFINE THE LINE</h4><ul><li><b style="color:var(--gold-bright);">Heel–toe level (the cue above).</b> Lead heel level with the rear big toe. It is easy to check and gives the shortest stagger.</li><li><b style="color:var(--gold-bright);">The base-box diagonal.</b> The USA Boxing training manual describes the rear heel on one side of an imaginary line and the front toes on the other. Another coach describes the front foot at 45° to the line from the front toe to the rear heel. These give a longer stagger.</li><li>Pick one cue, test it, and keep what passes the step and shove tests. The point of the line is a repeatable reference, not a magic number.</li></ul></div>
+<div class="teach-card"><h4>THE SLIGHT HINGE OF THE HIPS — WHAT IT IS AND ISN'T</h4><ul><li><b style="color:var(--gold-bright);">It is:</b> a small forward bend at the waist with the hips sitting back an inch or two, soft knees, and the weight on the balls of the feet. The classic manual says the body should be bent forward slightly at the waist, with the hips and shoulders level.</li><li><b style="color:var(--gold-bright);">It is not:</b> a deep crouch, a rounded back, or the head and chest lunging ahead of the lead knee.</li><li><b style="color:var(--gold-bright);">Feel:</b> sternum forward, hips back, heavy through the legs and tall through the chest.</li><li><b style="color:var(--gold-bright);">Check:</b> your nose stays behind the lead-knee line and you can still step in any direction.</li></ul></div>
+<div class="teach-card"><h4>COMMON FAULTS</h4><ul><li><b style="color:var(--red);">Tightrope feet:</b> both feet on one front-to-back line. You will tip sideways when you step or get hit.</li><li><b style="color:var(--red);">Too wide or too narrow:</b> wide kills mobility, narrow costs balance. Use the step test.</li><li><b style="color:var(--red);">Lead foot turned out:</b> squares the body and shows a bigger target.</li><li><b style="color:var(--red);">Flat or too-high rear heel:</b> see the Rear Heel tab.</li><li><b style="color:var(--red);">Head past the lead knee:</b> you are leaning into range instead of standing on your base.</li><li><b style="color:var(--red);">Crossing or closing the feet when you move:</b> the feet should stay at their stance width, near foot first.</li></ul></div>
+</div>
+<div class="at-panel" data-atpanel="at-visual" style="display:none;">
+<div class="diagram-card" style="margin:14px 0;"><h4>STANCE ANATOMY (TOP VIEW)</h4><svg viewBox="0 0 330 300" class="stance-svg" role="img" aria-label="Stance anatomy, top view: heel-toe line, gap, stagger and foot angles">
+<line x1="165" y1="28" x2="165" y2="292" class="stroke-muted" stroke-width="1" stroke-dasharray="4,4" opacity="0.6"/>
+<line x1="165" y1="26" x2="165" y2="14" class="stroke-muted" stroke-width="1.5"/><polygon points="165,9 160,18 170,18" class="fill-muted-dim"/>
+<text x="172" y="14" class="svg-lbl fill-muted" font-size="8.5">LINE TO OPPONENT</text>
+<line x1="140.5" y1="57.4" x2="189.5" y2="98.6" class="stroke-cream" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="140.5" cy="57.4" r="4.5" class="fill-gold"/><circle cx="189.5" cy="98.6" r="4.5" class="fill-red"/>
+<text x="220" y="82" class="svg-lbl fill-muted" font-size="8.5">SHOULDERS 35–45°</text>
+<line x1="141.4" y1="111.0" x2="188.6" y2="133.0" class="stroke-cream" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="141.4" cy="111.0" r="4.5" class="fill-gold"/><circle cx="188.6" cy="133.0" r="4.5" class="fill-red"/>
+<text x="214" y="126" class="svg-lbl fill-muted" font-size="8.5">HIPS 20–30°</text>
+<circle cx="165" cy="78" r="8" class="fill-none stroke-cream" stroke-width="1.5"/>
+<ellipse cx="126.4" cy="165.4" rx="12" ry="33.0" class="fill-none stroke-gold" stroke-width="2" transform="rotate(22 126.4 165.4)" />
+<ellipse cx="239.3" cy="219.3" rx="11" ry="33.0" class="fill-none stroke-red" stroke-width="2" transform="rotate(45 239.3 219.3)" />
+<line x1="40" y1="196" x2="300" y2="196" class="stroke-cream" stroke-width="1.2" stroke-dasharray="5,3"/>
+<circle cx="114.0" cy="196" r="4" class="fill-none stroke-gold" stroke-width="2"/><circle cx="262.7" cy="196.0" r="4" class="fill-red"/>
+<text x="6" y="190" class="svg-lbl fill-cream" font-size="8.5" font-weight="700">HEEL–TOE LINE</text>
+<text x="6" y="208" class="svg-lbl fill-muted" font-size="7.5">lead heel level with</text>
+<text x="6" y="218" class="svg-lbl fill-muted" font-size="7.5">rear big toe</text>
+<line x1="114.0" y1="196" x2="114.0" y2="156" class="stroke-muted" stroke-width="0.8" stroke-dasharray="2,2"/><path d="M 114.0,166.0 A 30,30 0 0,1 125.2,168.2" class="fill-none stroke-gold" stroke-width="1.5"/>
+<line x1="216.0" y1="242.66904755831214" x2="216.0" y2="198.66904755831214" class="stroke-muted" stroke-width="0.8" stroke-dasharray="2,2"/><path d="M 216.0,208.7 A 34,34 0 0,1 240.0,218.6" class="fill-none stroke-red" stroke-width="1.5"/>
+<text x="6" y="150" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">LEAD TOE</text><text x="6" y="161" class="svg-lbl fill-gold" font-size="8.5">15–30° IN</text>
+<text x="324" y="176" text-anchor="end" class="svg-lbl fill-red" font-size="8.5" font-weight="700">REAR TOE</text><text x="324" y="187" text-anchor="end" class="svg-lbl fill-red" font-size="8.5">40–50° OUT</text>
+<line x1="114.0" y1="266" x2="216.0" y2="266" class="stroke-gold" stroke-width="1.3"/><line x1="114.0" y1="262" x2="114.0" y2="270" class="stroke-gold" stroke-width="1.3"/><line x1="216.0" y1="262" x2="216.0" y2="270" class="stroke-gold" stroke-width="1.3"/>
+<text x="165" y="280" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">GAP = SHOULDER WIDTH (14–18 in)</text>
+<line x1="300" y1="196" x2="300" y2="242.7" class="stroke-gold" stroke-width="1.3"/><line x1="296" y1="196" x2="304" y2="196" class="stroke-gold" stroke-width="1.3"/><line x1="296" y1="242.7" x2="304" y2="242.7" class="stroke-gold" stroke-width="1.3"/>
+<text x="324" y="259" text-anchor="end" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">STAGGER</text><text x="324" y="270" text-anchor="end" class="svg-lbl fill-muted" font-size="7.5">heel to heel</text><text x="324" y="280" text-anchor="end" class="svg-lbl fill-muted" font-size="7.5">8–12 in to start</text>
+</svg><p class="fp-read-caption" style="margin-top:8px;">Orthodox shown, southpaw is the mirror image. Gold is the lead side, red is the rear side. The dashed line is the heel–toe line: the lead heel is level with the rear big toe. The angles are starting settings.</p></div>
+<div class="diagram-card" style="margin:14px 0;"><h4>SIDE VIEW — THE HINGE, THE KNEES AND THE REAR HEEL</h4><svg viewBox="0 0 330 272" class="stance-svg" role="img" aria-label="Stance side view: hip hinge, soft knees, raised rear heel, nose behind the lead knee">
+<line x1="20" y1="232" x2="310" y2="232" class="stroke-muted" stroke-width="1.5"/>
+<text x="22" y="14" class="svg-lbl fill-muted" font-size="8">OPPONENT</text><line x1="22" y1="20" x2="52" y2="20" class="stroke-muted" stroke-width="1.5"/><polygon points="16,20 26,16 26,24" class="fill-muted-dim"/>
+<line x1="96" y1="36" x2="96" y2="232" class="stroke-gold" stroke-width="1" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="100" y="44" class="svg-lbl fill-gold" font-size="7.5">lead-knee line</text>
+<path d="M 66,231 L 118,231 L 118,223 L 106,219 L 66,223 Z" class="fill-none stroke-gold" stroke-width="2"/>
+<line x1="152" y1="230" x2="200" y2="221" class="stroke-red" stroke-width="6" stroke-linecap="round"/>
+<circle cx="84" cy="228" r="3.5" class="fill-gold"/><circle cx="158" cy="228" r="3.5" class="fill-red"/>
+<polyline points="104,221 96,180 130,136" fill="none" class="stroke-gold" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196,217 172,180 136,138" fill="none" class="stroke-red" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="133" y1="136" x2="121" y2="78" class="stroke-cream" stroke-width="9" stroke-linecap="round"/>
+<circle cx="113" cy="58" r="15" class="fill-none stroke-cream" stroke-width="2"/>
+<polygon points="98,56 91,60 98,64" class="fill-none stroke-muted" stroke-width="1.2"/>
+<circle cx="86" cy="98" r="9" class="fill-gold" opacity="0.9"/><circle cx="106" cy="82" r="8" class="fill-red" opacity="0.9"/>
+<line x1="133" y1="136" x2="133" y2="96" class="stroke-muted" stroke-width="0.8" stroke-dasharray="2,2"/>
+<path d="M 133,112 A 24,24 0 0,0 127,113" class="fill-none stroke-cream" stroke-width="1.3"/>
+<text x="196" y="104" class="svg-lbl fill-cream" font-size="8.5" font-weight="700">SLIGHT HIP HINGE</text>
+<text x="196" y="115" class="svg-lbl fill-muted" font-size="7.5">hips sit back an inch or</text>
+<text x="196" y="125" class="svg-lbl fill-muted" font-size="7.5">two; torso leans 10–15°</text>
+<line x1="192" y1="110" x2="140" y2="112" class="stroke-cream" stroke-width="0.6" stroke-dasharray="2,2"/>
+<text x="196" y="178" class="svg-lbl fill-muted" font-size="7.5">knees soft,</text><text x="196" y="188" class="svg-lbl fill-muted" font-size="7.5">10–20° bend</text>
+<text x="200" y="56" class="svg-lbl fill-muted" font-size="7.5">NOSE NO FURTHER</text><text x="200" y="66" class="svg-lbl fill-muted" font-size="7.5">THAN THE LEAD KNEE</text>
+<text x="4" y="196" class="svg-lbl fill-muted" font-size="7.5">WEIGHT</text><text x="4" y="206" class="svg-lbl fill-muted" font-size="7.5">50/50 to</text><text x="4" y="216" class="svg-lbl fill-muted" font-size="7.5">55/45 rear</text>
+<text x="4" y="252" class="svg-lbl fill-gold" font-size="8">LEAD FOOT: heel light, mostly flat</text>
+<text x="4" y="264" class="svg-lbl fill-red" font-size="8">REAR FOOT: heel up 1–2 in, weight on the ball</text>
+</svg><p class="fp-read-caption" style="margin-top:8px;">The dashed gold line drops from the lead knee. The nose stays behind it. The hips sit back a little, the knees stay soft, and the rear heel is lifted an inch or two.</p></div>
+<div class="diagram-card" style="margin:14px 0;"><h4>LEAD TOE DIRECTION COMPARED</h4><svg viewBox="0 0 330 196" class="stance-svg" role="img" aria-label="Lead toe direction compared: out, straight, in 15 to 30 degrees, in 40 to 45 degrees">
+<text x="41" y="14" text-anchor="middle" class="svg-lbl fill-red" font-size="8.5" font-weight="700">OUT</text>
+<line x1="41" y1="30" x2="41" y2="150" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3" opacity="0.7"/>
+<text x="41" y="26" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">TO OPPONENT</text>
+<ellipse cx="41" cy="98" rx="12" ry="33" class="fill-none stroke-red" stroke-width="2.5" transform="rotate(-25 41 98)"/>
+<circle cx="27.1" cy="68.1" r="3" class="fill-red"/>
+<text x="41" y="168" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">outlier</text>
+<text x="41" y="178" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">in the sources</text>
+<line x1="82" y1="8" x2="82" y2="186" class="stroke-muted" stroke-width="0.8" opacity="0.5"/>
+<text x="123" y="14" text-anchor="middle" class="svg-lbl fill-muted" font-size="8.5" font-weight="700">STRAIGHT</text>
+<line x1="123" y1="30" x2="123" y2="150" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3" opacity="0.7"/>
+<text x="123" y="26" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">TO OPPONENT</text>
+<ellipse cx="123" cy="98" rx="12" ry="33" class="fill-none stroke-muted" stroke-width="2.5" transform="rotate(0 123 98)"/>
+<circle cx="123.0" cy="65.0" r="3" class="fill-muted"/>
+<text x="123" y="168" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">toe at the</text>
+<text x="123" y="178" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">opponent</text>
+<line x1="164" y1="8" x2="164" y2="186" class="stroke-muted" stroke-width="0.8" opacity="0.5"/>
+<text x="205" y="14" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">IN 15–30°</text>
+<line x1="205" y1="30" x2="205" y2="150" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3" opacity="0.7"/>
+<text x="205" y="26" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">TO OPPONENT</text>
+<ellipse cx="205" cy="98" rx="12" ry="33" class="fill-none stroke-gold" stroke-width="2.5" transform="rotate(20 205 98)"/>
+<circle cx="216.3" cy="67.0" r="3" class="fill-gold"/>
+<text x="205" y="168" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">the common</text>
+<text x="205" y="178" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">modern default</text>
+<line x1="246" y1="8" x2="246" y2="186" class="stroke-muted" stroke-width="0.8" opacity="0.5"/>
+<text x="287" y="14" text-anchor="middle" class="svg-lbl fill-muted" font-size="8.5" font-weight="700">IN 40–45°</text>
+<line x1="287" y1="30" x2="287" y2="150" class="stroke-muted" stroke-width="1" stroke-dasharray="3,3" opacity="0.7"/>
+<text x="287" y="26" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">TO OPPONENT</text>
+<ellipse cx="287" cy="98" rx="12" ry="33" class="fill-none stroke-muted" stroke-width="2.5" transform="rotate(42 287 98)"/>
+<circle cx="309.1" cy="73.5" r="3" class="fill-muted"/>
+<text x="287" y="168" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">older college</text>
+<text x="287" y="178" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">manuals</text>
+</svg><p class="fp-read-caption" style="margin-top:8px;">Top view of the lead foot. The sources I found mostly teach straight to turned in. Older college manuals turn it in more (about 45°). One source says out, and it is the outlier.</p></div>
+<div class="teach-card"><h4>HOW TO READ THE VISUALS</h4><ul><li>Lines and angles are the same everywhere in the app: gold is lead, red is rear, dashed is a reference line.</li><li>The heel–toe line is the distance cue. The gap bracket is the width. The stagger bracket is the front-to-back distance.</li><li>Use the Finder tab to turn these into inches or centimeters for your own body.</li></ul></div>
+</div>
+<div class="at-panel" data-atpanel="at-finder" style="display:none;">
+<div class="teach-card"><h4>HOW TO USE THE FINDER</h4><ul><li>Measure your shoulder width (outer edge of one shoulder to the other) and your foot length (heel to the tip of the big toe), then enter them below.</li><li>The results update as you type and switch between inches and centimeters.</li><li><b style="color:var(--gold-bright);">Start with the standard gap and the heel–toe-line stagger,</b> then use the step and shove tests to adjust. The other rows show how the narrow, wide and long variations scale to your body.</li></ul></div>
+<div class="teach-card at-finder"><h4>YOUR STANCE NUMBERS</h4>
+<div class="at-inputs">
+  <div class="at-field wide"><label for="atU">UNITS</label><select id="atU"><option value="in">inches</option><option value="cm">centimeters</option></select></div>
+  <div class="at-field"><label for="atS">SHOULDER WIDTH</label><input id="atS" type="number" inputmode="decimal" step="0.1" min="1" value="17"></div>
+  <div class="at-field"><label for="atL">FOOT LENGTH</label><input id="atL" type="number" inputmode="decimal" step="0.1" min="1" value="11"></div>
+</div>
+<div class="at-out" id="atOut"></div>
+</div>
+<div class="teach-card"><h4>WHAT THE ROWS MEAN</h4><ul><li><b style="color:var(--gold-bright);">Gap</b> is the sideways distance between your heels. Standard is one shoulder width.</li><li><b style="color:var(--gold-bright);">Stagger, heel–toe line</b> puts the rear big toe level with the lead heel, with the rear foot turned out 45°.</li><li><b style="color:var(--gold-bright);">Medium and long stagger</b> are for styles that want more reach and forward drive, at the cost of slower changes of direction.</li><li><b style="color:var(--gold-bright);">Rear heel lift</b> is how high the rear heel sits off the floor.</li><li>If you are not sure, start with the standard gap and the heel–toe-line stagger, then run the step test.</li></ul></div>
+</div>
+<div class="at-panel" data-atpanel="at-heel" style="display:none;">
+<div class="teach-card"><h4>THE SHORT ANSWER — FLAT OR RAISED?</h4><ul><li><b style="color:var(--gold-bright);">Default: slightly raised, about 1–2 inches</b> (a thumb to two fingers), with the weight on the ball of the rear foot. Not flat, and not up on the tiptoe.</li><li><b style="color:var(--gold-bright);">It is a ready position, not a fixed rule.</b> The heel goes down when you anchor a pivot, brace to absorb, or plant to counter, and it rises as you push and drive the cross.</li><li><b style="color:var(--gold-bright);">If the heel keeps dropping late in a round,</b> treat that as a sign you are tired and losing the stance, not as a style choice. Reset it.</li></ul></div>
+<div class="diagram-card" style="margin:14px 0;"><h4>REAR HEEL HEIGHT COMPARED</h4><svg viewBox="0 0 330 200" class="stance-svg" role="img" aria-label="Rear heel height compared: flat, slightly raised, too high">
+<line x1="110" y1="8" x2="110" y2="190" class="stroke-muted" stroke-width="0.8" opacity="0.5"/><line x1="220" y1="8" x2="220" y2="190" class="stroke-muted" stroke-width="0.8" opacity="0.5"/>
+<text x="55" y="14" text-anchor="middle" class="svg-lbl fill-muted" font-size="9" font-weight="700">FLAT</text>
+<line x1="9" y1="128" x2="101" y2="128" class="stroke-muted" stroke-width="1.2"/>
+<line x1="15" y1="126" x2="81" y2="126" class="stroke-muted" stroke-width="6" stroke-linecap="round"/>
+<line x1="81" y1="126" x2="71" y2="64" class="stroke-cream" stroke-width="5" stroke-linecap="round"/>
+<circle cx="31" cy="123" r="3.5" class="fill-muted"/>
+<text x="55" y="148" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">anchor for a pivot,</text>
+<text x="55" y="158" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">brace to absorb,</text>
+<text x="55" y="168" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">but slow to step</text>
+<text x="165" y="14" text-anchor="middle" class="svg-lbl fill-gold" font-size="9" font-weight="700">SLIGHT RAISE</text>
+<line x1="119" y1="128" x2="211" y2="128" class="stroke-muted" stroke-width="1.2"/>
+<line x1="125" y1="126" x2="191" y2="116" class="stroke-gold" stroke-width="6" stroke-linecap="round"/>
+<line x1="191" y1="116" x2="181" y2="64" class="stroke-cream" stroke-width="5" stroke-linecap="round"/>
+<circle cx="141" cy="123" r="3.5" class="fill-gold"/>
+<line x1="199" y1="128" x2="199" y2="116" class="stroke-cream" stroke-width="1"/><line x1="196" y1="116" x2="202" y2="116" class="stroke-cream" stroke-width="1"/>
+<text x="165" y="148" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">the default: about</text>
+<text x="165" y="158" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">1–2 in, weight on</text>
+<text x="165" y="168" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">the ball, ready to go</text>
+<text x="275" y="14" text-anchor="middle" class="svg-lbl fill-red" font-size="9" font-weight="700">TOO HIGH</text>
+<line x1="229" y1="128" x2="321" y2="128" class="stroke-muted" stroke-width="1.2"/>
+<line x1="235" y1="126" x2="301" y2="98" class="stroke-red" stroke-width="6" stroke-linecap="round"/>
+<line x1="301" y1="98" x2="291" y2="64" class="stroke-cream" stroke-width="5" stroke-linecap="round"/>
+<circle cx="251" cy="123" r="3.5" class="fill-red"/>
+<line x1="309" y1="128" x2="309" y2="98" class="stroke-cream" stroke-width="1"/><line x1="306" y1="98" x2="312" y2="98" class="stroke-cream" stroke-width="1"/>
+<text x="275" y="148" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">on the tiptoe:</text>
+<text x="275" y="158" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">unstable, calf</text>
+<text x="275" y="168" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">burns, head rises</text>
+<text x="165" y="192" text-anchor="middle" class="svg-lbl fill-muted" font-size="7">REAR FOOT, SIDE VIEW · TOE TO THE LEFT</text>
+</svg><p class="fp-read-caption" style="margin-top:8px;">Side view of the rear foot. Slightly raised is the default across the sources I found. Flat has real uses, and too high is unstable.</p></div>
+<div class="teach-card"><h4>WHAT THE SOURCES SAY</h4><ul><li><b style="color:var(--gold-bright);">College manual (compiled from classic texts):</b> lift the rear heel about 2 in off the floor and bend the rear knee.</li><li><b style="color:var(--gold-bright);">Evolve:</b> the rear heel slightly off the floor, up to about an inch. <b style="color:var(--gold-bright);">ExpertBoxing:</b> the back heel is always slightly lifted, being on the ball of the back foot gives mobility, and the front heel can be planted.</li><li><b style="color:var(--gold-bright);">USA Boxing training manual:</b> the front foot is the flat anchor and the back foot sits on the ball with the heel off the ground (described as optional, like a sprinter's start). In pivot drills, the back foot goes flat as the anchor while the front foot pivots on the ball.</li><li><b style="color:var(--gold-bright);">Classic Boxing Coach:</b> resting the back heel on the floor is a common beginner mistake that costs mobility.</li><li><b style="color:var(--gold-bright);">A punching-mechanics coach:</b> the heel comes off as a result of driving and clearing the hips. Do not try to lift the heel to punch.</li><li>A few teachers prefer a flatter rear foot for stability. I found no source that tested it.</li></ul></div>
+<div class="teach-card"><h4>WHAT THE RESEARCH SAYS</h4><ul><li>Biomechanics papers on the cross describe the rear leg as a main source of force, with large ground-reaction forces under the rear foot. That supports keeping the rear foot loaded and ready to push.</li><li><b style="color:var(--red);">Not found:</b> I did not find a study that compares a raised-heel stance with a flat-heel stance directly. The heel-height guidance comes from coaching sources, not experiments.</li><li>A 2025 paper looked at how fatigue changes lower-limb mechanics when punching. It did not test heel height, but it fits the idea that a collapsing stance late in a round is a warning sign.</li></ul></div>
+<div class="teach-card"><h4>WHEN FLAT, WHEN UP</h4><ul><li><b style="color:var(--gold-bright);">Up (1–2 in):</b> in the ready stance, when stepping and bouncing, and as you drive off the rear foot for a cross.</li><li><b style="color:var(--gold-bright);">Flat:</b> when the rear foot is the anchor for a lead-foot pivot, when you brace to absorb a shot, and when you plant for a counter.</li><li><b style="color:var(--gold-bright);">Too high:</b> tiptoeing makes you unstable, burns the calf and lifts the head.</li></ul></div>
+<div class="round-card open" data-key="at-heel-r1"><div class="round-card-head"><span><span class="round-label">DRILLS TO FEEL THE HEEL</span></span><span class="round-time">5 MIN <span class="round-chevron">▾</span></span></div><ul class="exercise-list"><li data-id="at-heel-r1-0"><label><input type="checkbox"><span>Thumb check — in your stance, slide a thumb under the rear heel. It should just fit, about an inch.</span></label></li><li data-id="at-heel-r1-1"><label><input type="checkbox"><span>Rock drill — rock the weight from the lead ball to the rear ball for 1 minute, keeping the rear heel at the same height.</span></label></li><li data-id="at-heel-r1-2"><label><input type="checkbox"><span>Pivot post — pivot on the ball of the lead foot with the rear foot flat as the anchor, 10 each way.</span></label></li><li data-id="at-heel-r1-3"><label><input type="checkbox"><span>Side-on video — film 30 seconds of shadowboxing and watch the rear heel. Does it drop when you tire?</span></label></li></ul></div>
+</div>
+<div class="at-panel" data-atpanel="at-fighters" style="display:none;">
+<div class="teach-card"><h4>HOW TO READ THIS TAB</h4><ul><li>Each card separates <b style="color:var(--gold-bright);">DOCUMENTED</b> (what write-ups and film study describe) from <b style="color:var(--gold-bright);">HUB SETTING</b> (the numbers this app uses to teach that style).</li><li><b style="color:var(--red);">Important:</b> nobody has published measured foot angles or spacing for these fighters. The hub settings are training numbers. Where the documented column is thin, so is the evidence.</li><li>In every diagram, gold is the lead side and red is the rear side. Southpaws are mirrored. The dashed line is the heel–toe line.</li></ul></div>
+<div class="diagram-card" style="margin:14px 0;"><h4>ALL STANCES SIDE BY SIDE (TOP VIEW)</h4><svg viewBox="0 0 330 830" class="stance-svg" role="img" aria-label="All fighter stances side by side, top view">
+<line x1="32.0" y1="20.7" x2="78.0" y2="59.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="32.0" cy="20.7" r="3.2" class="fill-gold"/><circle cx="78.0" cy="59.3" r="3.2" class="fill-red"/>
+<circle cx="55.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="38.0" cy="68.4" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(18 38.0 68.4)" />
+<ellipse cx="85.6" cy="108.9" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 85.6 108.9)" />
+<line x1="6" y1="81.5" x2="104" y2="81.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="55.0" y1="16" x2="55.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="55.0" y="11" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">HEARNS</text>
+<text x="55.0" y="149" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.00x · stagger 15 in</text>
+<text x="55.0" y="159" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 18° in · rear 43° out</text>
+<line x1="110" y1="4" x2="110" y2="162" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="140.4" y1="22.8" x2="189.6" y2="57.2" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="140.4" cy="22.8" r="3.2" class="fill-gold"/><circle cx="189.6" cy="57.2" r="3.2" class="fill-red"/>
+<circle cx="165.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="149.5" cy="68.6" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(20 149.5 68.6)" />
+<ellipse cx="194.0" cy="116.0" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(40 194.0 116.0)" />
+<line x1="116" y1="81.5" x2="214" y2="81.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="165.0" y1="16" x2="165.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="165.0" y="11" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">LEONARD</text>
+<text x="165.0" y="149" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 0.95x · stagger 18 in</text>
+<text x="165.0" y="159" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 20° in · rear 40° out</text>
+<line x1="220" y1="4" x2="220" y2="162" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="247.8" y1="27.3" x2="302.2" y2="52.7" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="247.8" cy="27.3" r="3.2" class="fill-gold"/><circle cx="302.2" cy="52.7" r="3.2" class="fill-red"/>
+<circle cx="275.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="256.6" cy="68.1" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(12 256.6 68.1)" />
+<ellipse cx="305.6" cy="98.9" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 305.6 98.9)" />
+<line x1="226" y1="81.5" x2="324" y2="81.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="275.0" y1="16" x2="275.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="275.0" y="11" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">DURÁN</text>
+<text x="275.0" y="149" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.00x · stagger 11 in</text>
+<text x="275.0" y="159" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 12° in · rear 43° out</text>
+<line x1="4" y1="166" x2="106" y2="166" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="30.4" y1="188.8" x2="79.6" y2="223.2" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="30.4" cy="188.8" r="3.2" class="fill-gold"/><circle cx="79.6" cy="223.2" r="3.2" class="fill-red"/>
+<circle cx="55.0" cy="206" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="38.0" cy="234.4" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(18 38.0 234.4)" />
+<ellipse cx="85.6" cy="269.9" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 85.6 269.9)" />
+<line x1="6" y1="247.5" x2="104" y2="247.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="55.0" y1="182" x2="55.0" y2="192" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="55.0" y="177" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">SIMS METHOD</text>
+<text x="55.0" y="315" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.00x · stagger 13 in</text>
+<text x="55.0" y="325" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 18° in · rear 43° out</text>
+<line x1="110" y1="170" x2="110" y2="328" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="114" y1="166" x2="216" y2="166" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="142.0" y1="186.7" x2="188.0" y2="225.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="142.0" cy="186.7" r="3.2" class="fill-gold"/><circle cx="188.0" cy="225.3" r="3.2" class="fill-red"/>
+<circle cx="165.0" cy="206" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="147.4" cy="234.6" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(20 147.4 234.6)" />
+<ellipse cx="196.7" cy="272.4" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 196.7 272.4)" />
+<line x1="116" y1="247.5" x2="214" y2="247.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="165.0" y1="182" x2="165.0" y2="192" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="165.0" y="177" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">SÁNCHEZ</text>
+<text x="165.0" y="315" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.05x · stagger 14 in</text>
+<text x="165.0" y="325" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 20° in · rear 43° out</text>
+<line x1="220" y1="170" x2="220" y2="328" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="224" y1="166" x2="326" y2="166" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="255.7" y1="183.0" x2="294.3" y2="229.0" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="255.7" cy="183.0" r="3.2" class="fill-gold"/><circle cx="294.3" cy="229.0" r="3.2" class="fill-red"/>
+<circle cx="275.0" cy="206" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="257.3" cy="234.2" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(15 257.3 234.2)" />
+<ellipse cx="306.3" cy="273.1" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(47 306.3 273.1)" />
+<line x1="226" y1="247.5" x2="324" y2="247.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="275.0" y1="182" x2="275.0" y2="192" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="275.0" y="177" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">TONEY</text>
+<text x="275.0" y="315" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.00x · stagger 14 in</text>
+<text x="275.0" y="325" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 15° in · rear 47° out</text>
+<line x1="4" y1="332" x2="106" y2="332" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="79.6" y1="354.8" x2="30.4" y2="389.2" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="79.6" cy="354.8" r="3.2" class="fill-gold"/><circle cx="30.4" cy="389.2" r="3.2" class="fill-red"/>
+<circle cx="55.0" cy="372" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="74.8" cy="400.2" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(-15 74.8 400.2)" />
+<ellipse cx="22.2" cy="433.4" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(-43 22.2 433.4)" />
+<line x1="6" y1="413.5" x2="104" y2="413.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="55.0" y1="348" x2="55.0" y2="358" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="55.0" y="343" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">WHITAKER (SP)</text>
+<text x="55.0" y="481" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.10x · stagger 12 in</text>
+<text x="55.0" y="491" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 15° in · rear 43° out</text>
+<line x1="110" y1="336" x2="110" y2="494" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="114" y1="332" x2="216" y2="332" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="140.4" y1="354.8" x2="189.6" y2="389.2" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="140.4" cy="354.8" r="3.2" class="fill-gold"/><circle cx="189.6" cy="389.2" r="3.2" class="fill-red"/>
+<circle cx="165.0" cy="372" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="148.5" cy="400.6" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(20 148.5 400.6)" />
+<ellipse cx="195.6" cy="433.4" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 195.6 433.4)" />
+<line x1="116" y1="413.5" x2="214" y2="413.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="165.0" y1="348" x2="165.0" y2="358" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="165.0" y="343" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">ROBINSON</text>
+<text x="165.0" y="481" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.00x · stagger 12 in</text>
+<text x="165.0" y="491" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 20° in · rear 43° out</text>
+<line x1="220" y1="336" x2="220" y2="494" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="224" y1="332" x2="326" y2="332" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="257.8" y1="347.4" x2="292.2" y2="396.6" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="257.8" cy="347.4" r="3.2" class="fill-gold"/><circle cx="292.2" cy="396.6" r="3.2" class="fill-red"/>
+<circle cx="275.0" cy="372" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="260.6" cy="400.6" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(20 260.6 400.6)" />
+<ellipse cx="303.5" cy="438.4" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 303.5 438.4)" />
+<line x1="226" y1="413.5" x2="324" y2="413.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="275.0" y1="348" x2="275.0" y2="358" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="275.0" y="343" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">LÓPEZ</text>
+<text x="275.0" y="481" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 0.90x · stagger 14 in</text>
+<text x="275.0" y="491" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 20° in · rear 43° out</text>
+<line x1="4" y1="498" x2="106" y2="498" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="32.0" y1="518.7" x2="78.0" y2="557.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="32.0" cy="518.7" r="3.2" class="fill-gold"/><circle cx="78.0" cy="557.3" r="3.2" class="fill-red"/>
+<circle cx="55.0" cy="538" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="31.6" cy="566.4" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(18 31.6 566.4)" />
+<ellipse cx="92.3" cy="622.3" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(45 92.3 622.3)" />
+<line x1="6" y1="579.5" x2="104" y2="579.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="55.0" y1="514" x2="55.0" y2="524" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="55.0" y="509" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">INOUE</text>
+<text x="55.0" y="647" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.30x · stagger 21 in</text>
+<text x="55.0" y="657" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 18° in · rear 45° out</text>
+<line x1="110" y1="502" x2="110" y2="660" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="114" y1="498" x2="216" y2="498" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="145.7" y1="515.0" x2="184.3" y2="561.0" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="145.7" cy="515.0" r="3.2" class="fill-gold"/><circle cx="184.3" cy="561.0" r="3.2" class="fill-red"/>
+<circle cx="165.0" cy="538" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="145.3" cy="566.6" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(20 145.3 566.6)" />
+<ellipse cx="199.2" cy="607.3" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(45 199.2 607.3)" />
+<line x1="116" y1="579.5" x2="214" y2="579.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="165.0" y1="514" x2="165.0" y2="524" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="165.0" y="509" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">MAYWEATHER</text>
+<text x="165.0" y="647" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.15x · stagger 15 in</text>
+<text x="165.0" y="657" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 20° in · rear 45° out</text>
+<line x1="220" y1="502" x2="220" y2="660" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="224" y1="498" x2="326" y2="498" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="252.0" y1="518.7" x2="298.0" y2="557.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="252.0" cy="518.7" r="3.2" class="fill-gold"/><circle cx="298.0" cy="557.3" r="3.2" class="fill-red"/>
+<circle cx="275.0" cy="538" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="258.0" cy="566.4" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(18 258.0 566.4)" />
+<ellipse cx="305.6" cy="601.9" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 305.6 601.9)" />
+<line x1="226" y1="579.5" x2="324" y2="579.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="275.0" y1="514" x2="275.0" y2="524" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="275.0" y="509" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">CRAWFORD</text>
+<text x="275.0" y="647" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.00x · stagger 13 in</text>
+<text x="275.0" y="657" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 18° in · rear 43° out</text>
+<line x1="4" y1="664" x2="106" y2="664" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="79.6" y1="686.8" x2="30.4" y2="721.2" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="79.6" cy="686.8" r="3.2" class="fill-gold"/><circle cx="30.4" cy="721.2" r="3.2" class="fill-red"/>
+<circle cx="55.0" cy="704" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="72.0" cy="732.4" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(-18 72.0 732.4)" />
+<ellipse cx="24.4" cy="772.9" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(-43 24.4 772.9)" />
+<line x1="6" y1="745.5" x2="104" y2="745.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="55.0" y1="680" x2="55.0" y2="690" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="55.0" y="675" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">NAKATANI (SP)</text>
+<text x="55.0" y="813" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.00x · stagger 15 in</text>
+<text x="55.0" y="823" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 18° in · rear 43° out</text>
+<line x1="110" y1="668" x2="110" y2="826" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="114" y1="664" x2="216" y2="664" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="142.0" y1="684.7" x2="188.0" y2="723.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="142.0" cy="684.7" r="3.2" class="fill-gold"/><circle cx="188.0" cy="723.3" r="3.2" class="fill-red"/>
+<circle cx="165.0" cy="704" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="153.5" cy="735.8" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(45 153.5 735.8)" />
+<ellipse cx="196.0" cy="780.8" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(45 196.0 780.8)" />
+<line x1="116" y1="745.5" x2="214" y2="745.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="165.0" y1="680" x2="165.0" y2="690" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="165.0" y="675" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">CLASSIC MANUAL</text>
+<text x="165.0" y="813" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.00x · stagger 18 in</text>
+<text x="165.0" y="823" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 45° in · rear 45° out</text>
+<line x1="220" y1="668" x2="220" y2="826" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="224" y1="664" x2="326" y2="664" class="stroke-muted" stroke-width="0.6" opacity="0.4"/>
+<line x1="252.0" y1="684.7" x2="298.0" y2="723.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="252.0" cy="684.7" r="3.2" class="fill-gold"/><circle cx="298.0" cy="723.3" r="3.2" class="fill-red"/>
+<circle cx="275.0" cy="704" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="257.8" cy="732.8" rx="5.2" ry="13.8" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(22 257.8 732.8)" />
+<ellipse cx="307.0" cy="768.3" rx="5.0" ry="13.8" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(45 307.0 768.3)" />
+<line x1="226" y1="745.5" x2="324" y2="745.5" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="275.0" y1="680" x2="275.0" y2="690" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="275.0" y="675" text-anchor="middle" class="svg-lbl fill-gold" font-size="7.5" font-weight="700">TODAY: TYPICAL</text>
+<text x="275.0" y="813" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">gap 1.05x · stagger 13 in</text>
+<text x="275.0" y="823" text-anchor="middle" class="svg-lbl fill-muted" font-size="6.5">lead 22° in · rear 45° out</text>
+</svg><p class="fp-read-caption" style="margin-top:8px;">Hub settings drawn to the same scale, with 17-inch shoulders. The last two panels are references: the classic college-manual stance and today's typical coaching stance.</p></div>
+<div class="skill-card" data-skill-id="at-hearns">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">ORTHODOX · KRONK</span><span class="skill-name">Thomas Hearns — Tall, Angled, Long Jab</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Hearns stance setting, top view">
+<line x1="75.1" y1="10.7" x2="144.9" y2="69.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="75.1" cy="10.7" r="3.2" class="fill-gold"/><circle cx="144.9" cy="69.3" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="84.2" cy="75.9" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(18 84.2 75.9)" />
+<ellipse cx="156.6" cy="137.5" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 156.6 137.5)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 18° in · rear 43° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.00x shoulders · stagger 15 in · shoulders 40°</text>
+</svg></div>
+<p class="skill-desc">A tall, long-limbed boxer-puncher with a very long reach, known for a long pawing jab and stiff arm. <b style="color:var(--red);">How sure:</b> moderate on the style, none on measurements.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Tall frame and a very long reach.</li><li>Long-range pawing jab and stiff arm to hold distance.</li><li>Described as angled rather than squared up (forum film study, low reliability).</li><li>Foot spacing: not documented.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Lead 18° in, rear 43° out.</li><li>Gap about 1.0× shoulder width.</li><li>Stagger about 15 in, longer for a tall fighter.</li><li>Shoulders about 40°, rear heel up 1–2 in.</li><li>Weight 50/50.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-leonard">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">ORTHODOX · OLD SCHOOL</span><span class="skill-name">Sugar Ray Leonard — Hip-Width Gap, Long Stagger</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Leonard stance setting, top view">
+<line x1="72.6" y1="13.8" x2="147.4" y2="66.2" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="72.6" cy="13.8" r="3.2" class="fill-gold"/><circle cx="147.4" cy="66.2" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="86.5" cy="76.2" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(20 86.5 76.2)" />
+<ellipse cx="154.1" cy="148.2" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(40 154.1 148.2)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 20° in · rear 40° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 0.95x shoulders · stagger 18 in · shoulders 35°</text>
+</svg></div>
+<p class="skill-desc">Your Leonard reference sheet (a practice reconstruction) describes a side-to-side gap of about hip width and a long stagger. <b style="color:var(--red);">How sure:</b> moderate, because it rests on one reconstruction sheet.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Side to side about hip width.</li><li>Front to back about 1.0–1.25× shoulder width.</li><li>About 50/50 weight, balls of the feet, heels light.</li><li>Rear heel slightly outside the lead heel.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Lead 20° in, rear 40° out.</li><li>Gap about 0.95× shoulder width.</li><li>Stagger about 18 in.</li><li>Shoulders about 35°.</li><li>Weight 50/50.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-duran">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">ORTHODOX · PRESSURE</span><span class="skill-name">Roberto Durán — Squarer, Compact, Forward</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Durán stance setting, top view">
+<line x1="68.7" y1="20.7" x2="151.3" y2="59.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="68.7" cy="20.7" r="3.2" class="fill-gold"/><circle cx="151.3" cy="59.3" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="82.0" cy="75.4" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(12 82.0 75.4)" />
+<ellipse cx="156.6" cy="122.3" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 156.6 122.3)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 12° in · rear 43° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.00x shoulders · stagger 11 in · shoulders 25°</text>
+</svg></div>
+<p class="skill-desc">Described as a pressure fighter who pivots to open angles, ducks and rolls, and works at close range with intelligent feet and head movement. <b style="color:var(--red);">How sure:</b> low on the feet, moderate on the style.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Pressure and forward movement.</li><li>Pivots to open angles and ducks and rolls.</li><li>Close-range work and tie-ups.</li><li>Foot spacing: not documented.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Lead 12° in (squarer), rear 43° out.</li><li>Gap about 1.0× shoulder width.</li><li>Stagger about 11 in, shorter.</li><li>Shoulders about 25°, weight slightly forward.</li><li>Knees bent a little more.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-sims">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">COACHING METHOD</span><span class="skill-name">Sims Method — Chin Behind the Lead Foot</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Sims Method stance setting, top view">
+<line x1="72.6" y1="13.8" x2="147.4" y2="66.2" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="72.6" cy="13.8" r="3.2" class="fill-gold"/><circle cx="147.4" cy="66.2" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="84.2" cy="75.9" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(18 84.2 75.9)" />
+<ellipse cx="156.6" cy="129.9" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 156.6 129.9)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 18° in · rear 43° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.00x shoulders · stagger 13 in · shoulders 35°</text>
+</svg></div>
+<p class="skill-desc">A coaching system built from the texts you saved: the jab and pull, the pot shot rhythm and a stance that keeps the chin behind the lead foot. <b style="color:var(--red);">How sure:</b> secondhand, from your saved coaching texts.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Chin behind the lead foot.</li><li>Back foot always on the ball, never flat.</li><li>Slight crouch for a shorter fighter.</li><li>Outside to inside range with the feet deciding.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Lead 18° in, rear 43° out.</li><li>Gap about 1.0× shoulder width.</li><li>Stagger about 13 in.</li><li>Shoulders about 35°, rear heel up.</li><li>Weight 50/50.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-sanchez">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">ORTHODOX · OLD SCHOOL</span><span class="skill-name">Salvador Sánchez — Balanced, Bladed at Range</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Sánchez stance setting, top view">
+<line x1="75.1" y1="10.7" x2="144.9" y2="69.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="75.1" cy="10.7" r="3.2" class="fill-gold"/><circle cx="144.9" cy="69.3" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="83.2" cy="76.2" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(20 83.2 76.2)" />
+<ellipse cx="158.2" cy="133.7" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 158.2 133.7)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 20° in · rear 43° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.05x shoulders · stagger 14 in · shoulders 40°</text>
+</svg></div>
+<p class="skill-desc">Write-ups describe constant bouncing at the edge of range, a balanced stance with good width, bladed at range and squared up at close range. <b style="color:var(--red);">How sure:</b> moderate on the bounce and transitions, low on width.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Balanced, weight central, good width in one analysis.</li><li>Bladed at range, squared at close range.</li><li>Constant edge-of-range bounce.</li><li>Seamless weight transfer from back foot to front foot.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Range: lead 20° in, rear 43° out.</li><li>Close range: lead 10–15° in, rear 25–30° out.</li><li>Gap about 1.05× shoulder width.</li><li>Stagger about 14 in.</li><li>Shoulders about 40° at range.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-toney">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">ORTHODOX · PHILLY SHELL</span><span class="skill-name">James Toney — Bladed Shell, Weight Back</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Toney stance setting, top view">
+<line x1="80.7" y1="5.1" x2="139.3" y2="74.9" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="80.7" cy="5.1" r="3.2" class="fill-gold"/><circle cx="139.3" cy="74.9" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="83.1" cy="75.6" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(15 83.1 75.6)" />
+<ellipse cx="157.6" cy="134.7" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(47 157.6 134.7)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 15° in · rear 47° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.00x shoulders · stagger 14 in · shoulders 50°</text>
+</svg></div>
+<p class="skill-desc">The Philly shell is described as a much more bladed stance with the weight back, the lead shoulder raised and the shoulder roll as the main defense. <b style="color:var(--red);">How sure:</b> low to moderate; the shell is well described, the feet are not.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Much more bladed than a standard stance.</li><li>Weight toward the rear leg.</li><li>Shoulder roll and the shell guard.</li><li>Foot spacing: not documented.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Lead 15° in, rear 47° out.</li><li>Gap about 1.0× shoulder width.</li><li>Stagger about 14 in.</li><li>Shoulders about 50°.</li><li>Weight about 60% rear.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-whitaker">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">SOUTHPAW · OLD SCHOOL</span><span class="skill-name">Pernell Whitaker — The Adjustable Base</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Whitaker stance setting, top view">
+<line x1="147.4" y1="13.8" x2="72.6" y2="66.2" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="147.4" cy="13.8" r="3.2" class="fill-gold"/><circle cx="72.6" cy="66.2" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="140.1" cy="75.6" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(-15 140.1 75.6)" />
+<ellipse cx="60.2" cy="126.1" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(-43 60.2 126.1)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · SOUTHPAW (lead = right)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 15° in · rear 43° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.10x shoulders · stagger 12 in · shoulders 35°</text>
+</svg></div>
+<p class="skill-desc">Described as switching between a counter-ready mode and an evasive mode, comfortable low in a squat, with pivots off the lead foot. The classic college manual even cites him as an example of keeping the lead foot and trunk turned inward. <b style="color:var(--red);">How sure:</b> moderate on the two modes and the pivots, low on width.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Two modes: counter-ready and evasive.</li><li>Lower and looser when evading.</li><li>Pivots off the lead foot to change angle.</li><li>Sometimes took the inside foot position, unusual for a southpaw.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Southpaw: lead is the right foot.</li><li>Lead 15° in, rear 43° out.</li><li>Gap about 1.1× shoulder width.</li><li>Stagger about 12 in.</li><li>Shoulders about 35°.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-robinson">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">ORTHODOX · OLD SCHOOL</span><span class="skill-name">Sugar Ray Robinson — Balls of the Feet, Low Lead Hand</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Robinson stance setting, top view">
+<line x1="72.6" y1="13.8" x2="147.4" y2="66.2" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="72.6" cy="13.8" r="3.2" class="fill-gold"/><circle cx="147.4" cy="66.2" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="84.8" cy="76.2" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(20 84.8 76.2)" />
+<ellipse cx="156.6" cy="126.1" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 156.6 126.1)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 20° in · rear 43° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.00x shoulders · stagger 12 in · shoulders 35°</text>
+</svg></div>
+<p class="skill-desc">Described with the lead hand held low, the right fist tucked under the chin, the weight on the balls of the feet and the head off the centerline. <b style="color:var(--red);">How sure:</b> high on the hands and balance, none on foot spacing.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Lead hand low, ready to counter.</li><li>Rear fist unclenched under the chin.</li><li>On the balls of the feet, balanced and poised to spring.</li><li>Foot spacing and angles: not documented.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Lead 20° in, rear 43° out.</li><li>Gap about 1.0× shoulder width.</li><li>Stagger about 12 in.</li><li>Shoulders about 35°.</li><li>Weight 50/50.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-lopez">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">ORTHODOX · OLD SCHOOL</span><span class="skill-name">Ricardo "Finito" López — The Slanted Stance</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="López stance setting, top view">
+<line x1="83.8" y1="2.6" x2="136.2" y2="77.4" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="83.8" cy="2.6" r="3.2" class="fill-gold"/><circle cx="136.2" cy="77.4" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="88.1" cy="76.2" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(20 88.1 76.2)" />
+<ellipse cx="153.3" cy="133.7" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 153.3 133.7)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 20° in · rear 43° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 0.90x shoulders · stagger 14 in · shoulders 55°</text>
+</svg></div>
+<p class="skill-desc">Described with a sharp, slanted stance, left shoulder pointing at the opponent, chin tucked, a high guard with the elbows in, balanced and light on the toes. <b style="color:var(--red);">How sure:</b> moderate on the bladed profile, none on foot width.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Bladed with the lead shoulder aimed at the opponent.</li><li>Chin tucked and a high guard.</li><li>Balanced and light on the toes.</li><li>Foot width: not documented.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Lead 20° in, rear 43° out.</li><li>Gap about 0.9× shoulder width.</li><li>Stagger about 14 in.</li><li>Shoulders about 55°.</li><li>Weight 50/50.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-inoue">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">ORTHODOX · MODERN</span><span class="skill-name">Naoya Inoue — Long Base, Then Plant</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Inoue stance setting, top view">
+<line x1="75.1" y1="10.7" x2="144.9" y2="69.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="75.1" cy="10.7" r="3.2" class="fill-gold"/><circle cx="144.9" cy="69.3" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="74.5" cy="75.9" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(18 74.5 75.9)" />
+<ellipse cx="166.8" cy="160.8" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(45 166.8 160.8)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 18° in · rear 45° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.30x shoulders · stagger 21 in · shoulders 40°</text>
+</svg></div>
+<p class="skill-desc">Described with a wide, long base when playing safe, never flat-footed with a slight bounce, then briefly planting with the heels slightly raised to release power. <b style="color:var(--red);">How sure:</b> moderate; two write-ups agree on the bounce and the plant.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Wide, long base when playing safe.</li><li>Slight bounce, never flat-footed.</li><li>Plants briefly, heels slightly raised, to turn through shots.</li><li>Compact with a high guard.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Lead 18° in, rear 45° out.</li><li>Gap about 1.3× shoulder width.</li><li>Stagger about 21 in.</li><li>Shoulders about 40°.</li><li>Weight 50/50, plants for power.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-mayweather">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">ORTHODOX · MODERN</span><span class="skill-name">Floyd Mayweather — Bladed, Weight Back</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Mayweather stance setting, top view">
+<line x1="80.7" y1="5.1" x2="139.3" y2="74.9" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="80.7" cy="5.1" r="3.2" class="fill-gold"/><circle cx="139.3" cy="74.9" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="80.0" cy="76.2" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(20 80.0 76.2)" />
+<ellipse cx="161.9" cy="138.0" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(45 161.9 138.0)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 20° in · rear 45° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.15x shoulders · stagger 15 in · shoulders 50°</text>
+</svg></div>
+<p class="skill-desc">Described as bladed with the weight leaning toward the rear foot, a shoulder roll, stepping back to evade and planting the back foot to step in and punch. One popular write-up calls his stance wider than a knockout-seeker's. <b style="color:var(--red);">How sure:</b> moderate on weight back and plant-and-step, lower on a wider base.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Bladed with the lead shoulder covering the chin.</li><li>Weight leaning toward the rear foot.</li><li>Plants the back foot and steps in to punch.</li><li>Reportedly a wider base, per one write-up.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Lead 20° in, rear 45° out.</li><li>Gap about 1.15× shoulder width.</li><li>Stagger about 15 in.</li><li>Shoulders about 50°.</li><li>Weight about 60% rear.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-crawford">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">SWITCH-HITTER · MODERN</span><span class="skill-name">Terence Crawford — Weight on the Rear Foot</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Crawford stance setting, top view">
+<line x1="75.1" y1="10.7" x2="144.9" y2="69.3" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="75.1" cy="10.7" r="3.2" class="fill-gold"/><circle cx="144.9" cy="69.3" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="84.2" cy="75.9" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(18 84.2 75.9)" />
+<ellipse cx="156.6" cy="129.9" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(43 156.6 129.9)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · ORTHODOX (lead = left)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 18° in · rear 43° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.00x shoulders · stagger 13 in · shoulders 40°</text>
+</svg></div>
+<p class="skill-desc">Described as shifting weight toward the rear foot with the head over the rear foot, and using feints and stance changes. <b style="color:var(--red);">How sure:</b> moderate on weight back and stance switching, none on width.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Weight toward the rear foot, head over it.</li><li>Feints and stance switching.</li><li>Footwork to stay out of range.</li><li>Foot width: not documented.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Lead 18° in, rear 43° out.</li><li>Gap about 1.0× shoulder width.</li><li>Stagger about 13 in.</li><li>Shoulders about 40°.</li><li>Weight about 60% rear.</li></ul></div></div>
+</div>
+</div>
+<div class="skill-card" data-skill-id="at-nakatani">
+<div class="skill-card-head"><div class="skill-head-left"><span class="skill-tag">SOUTHPAW · MODERN</span><span class="skill-name">Junto Nakatani — Tall Southpaw at Mid-Range</span></div><div class="skill-head-right"><button class="star-btn" aria-label="Add to focus list">○</button><span class="skill-chevron">▾</span></div></div>
+<div class="skill-body">
+<div class="diagram-card" style="margin:6px 0 10px;"><svg viewBox="0 0 220 214" class="stance-svg" role="img" aria-label="Nakatani stance setting, top view">
+<line x1="147.4" y1="13.8" x2="72.6" y2="66.2" class="stroke-cream" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="147.4" cy="13.8" r="3.2" class="fill-gold"/><circle cx="72.6" cy="66.2" r="3.2" class="fill-red"/>
+<circle cx="110.0" cy="40" r="5" class="fill-none stroke-cream" stroke-width="1.2"/>
+<ellipse cx="135.8" cy="75.9" rx="5.2" ry="20.9" class="fill-none stroke-gold" stroke-width="1.8" transform="rotate(-18 135.8 75.9)" />
+<ellipse cx="63.4" cy="137.5" rx="5.0" ry="20.9" class="fill-none stroke-red" stroke-width="1.8" transform="rotate(-43 63.4 137.5)" />
+<line x1="6" y1="95.8" x2="214" y2="95.8" class="stroke-cream" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
+<line x1="110.0" y1="16" x2="110.0" y2="26" class="stroke-muted" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>
+<text x="110" y="12" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">TOP VIEW · SOUTHPAW (lead = right)</text>
+<text x="110" y="196" text-anchor="middle" class="svg-lbl fill-gold" font-size="8.5" font-weight="700">lead 18° in · rear 43° out</text>
+<text x="110" y="208" text-anchor="middle" class="svg-lbl fill-muted" font-size="7.5">gap 1.00x shoulders · stagger 15 in · shoulders 35°</text>
+</svg></div>
+<p class="skill-desc">Described as a tall, long southpaw who hunts the straight left, fights a good deal at mid-range and steps off the center line to find angles. <b style="color:var(--red);">How sure:</b> moderate on the style, none on stance details.</p>
+<div class="skill-spec"><div class="skill-spec-col"><h4>DOCUMENTED</h4><ul><li>Tall, long southpaw.</li><li>Works at mid-range.</li><li>Steps off the line for the straight left.</li><li>Foot spacing: not documented.</li></ul></div><div class="skill-spec-col"><h4>HUB SETTING</h4><ul><li>Southpaw: lead is the right foot.</li><li>Lead 18° in, rear 43° out.</li><li>Gap about 1.0× shoulder width.</li><li>Stagger about 15 in.</li><li>Shoulders about 35°.</li></ul></div></div>
+</div>
+</div>
+<div class="teach-card"><h4>THE TWO REFERENCE PANELS</h4><ul><li><b style="color:var(--gold-bright);">Classic manual:</b> the stance from the college boxing manual: shoulder-width gap, lead foot turned in about 45°, the rear heel about 2 in up, with a long natural-step stagger. The rear foot angle is not given, so 45° is assumed.</li><li><b style="color:var(--gold-bright);">Today's typical:</b> what most coaches teach now: shoulder-width gap, lead foot in 15–30°, rear foot out about 45°, and a 12–15 in stagger.</li></ul></div>
+</div>
+<div class="at-panel" data-atpanel="at-research" style="display:none;">
+<div class="teach-card"><h4>HOW TO READ THE RESEARCH</h4><ul><li><b style="color:var(--gold-bright);">Best sources:</b> a college boxing manual compiled from the classic texts (Haislet, Dempsey and others), the USA Boxing training manual, and peer-reviewed biomechanics papers.</li><li><b style="color:var(--gold-bright);">Everything else</b> is coaching websites of mixed quality and forum posts. I have marked the weak ones.</li><li>Where sources disagree, the Atlas shows the range and says which side most of them fall on.</li></ul></div>
+<div class="teach-card"><h4>LEAD FOOT DIRECTION</h4><ul><li><b style="color:var(--gold-bright);">College manual:</b> turned in about 45°. An outward-turned lead foot squares the body and shows a bigger target.</li><li><b style="color:var(--gold-bright);">Balazs Boxing:</b> toes between 12 and 2 o'clock, so straight to turned in. <b style="color:var(--gold-bright);">Fight Encyclopedia:</b> toward the opponent or slightly inward. <b style="color:var(--gold-bright);">12 Rounds Boxing Academy:</b> slightly inward.</li><li><b style="color:var(--gold-bright);">Warrior Punch and Peloton:</b> toes at the target.</li><li><b style="color:var(--gold-bright);">Outlier:</b> Ring Kong says about 30–45° outward. Another article is internally inconsistent on the direction.</li><li><b style="color:var(--gold-bright);">Conclusion:</b> straight to turned in. The Atlas starts at 15–30° and notes that older manuals use about 45°.</li></ul></div>
+<div class="teach-card"><h4>REAR FOOT ANGLE</h4><ul><li>About 45° out is the most common answer (Warrior Punch, Fight Encyclopedia, BoxingWiki).</li><li>Peloton points the rear toes toward 2 o'clock, about 60°. Balazs Boxing allows between 12 and 2 o'clock. A commenter on ExpertBoxing gave 45° and later 55–60°.</li><li><b style="color:var(--gold-bright);">Range:</b> 35–60°. The Atlas starts at 40–50°.</li></ul></div>
+<div class="teach-card"><h4>GAP (STANCE WIDTH)</h4><ul><li>Shoulder width: ExpertBoxing, FightCamp, BoxingWiki and the college manual.</li><li>At least shoulder width or slightly greater: the USA Boxing training manual. A little more than shoulder width: MyBoxingCoach.</li><li><b style="color:var(--gold-bright);">Range:</b> 1.0–1.2× shoulder width. Wider or narrower is a style choice that the step test should confirm.</li></ul></div>
+<div class="teach-card"><h4>STAGGER (FRONT TO BACK)</h4><ul><li><b style="color:var(--gold-bright);">College manual:</b> one natural walking step forward from shoulder width, the longest answer.</li><li><b style="color:var(--gold-bright);">Balazs Boxing:</b> a step of 12–15 in. <b style="color:var(--gold-bright);">BoxingWiki:</b> rear foot about 18 in behind the lead foot.</li><li><b style="color:var(--gold-bright);">FightCamp and a classic coach:</b> lead heel level with the rear toe, the shortest answer, about 8–11 in.</li><li><b style="color:var(--gold-bright);">USA Boxing and MyBoxingCoach:</b> the heel-and-toe diagonal across the base, which is longer.</li><li><b style="color:var(--gold-bright);">Range:</b> about 8 to 28 in across sources, with 12–18 in the common middle. Test it rather than trusting a number.</li></ul></div>
+<div class="teach-card"><h4>REAR HEEL, WEIGHT AND THE HINGE</h4><ul><li><b style="color:var(--gold-bright);">Rear heel:</b> about 1–2 in up (college manual, Evolve, ExpertBoxing). See the Rear Heel tab.</li><li><b style="color:var(--gold-bright);">Weight:</b> even or slightly on the rear leg (college manual, Fight Encyclopedia). MyBoxingCoach: central or on the back leg, with the nose behind the front knee. Warrior Punch leans slightly forward, which is the outlier.</li><li><b style="color:var(--gold-bright);">The hinge:</b> the college manual says the body is bent forward slightly at the waist with the hips and shoulders level. Balazs Boxing: hips level and under the shoulders over the midpoint between the feet. ExpertBoxing: knees always bent, hips relaxed and heavy.</li><li><b style="color:var(--gold-bright);">Body angle:</b> BoxingWiki puts the shoulders about 30–45° off square. ExpertBoxing says the shoulders are only slightly turned. The Atlas uses 35–45° for the shoulders and 20–30° for the hips.</li></ul></div>
+<div class="teach-card"><h4>WHAT CHANGED IN THE HUB</h4><ul><li><b style="color:var(--red);">Lead foot direction:</b> corrected from turned slightly out to turned slightly in, in every foot-position diagram and foot-placement guide, and in the notes that described it.</li><li>The angle numbers in each fighter folder stayed the same. They now mean "turned in".</li><li>The Stance Breakdown folder's diagrams and its build steps were corrected the same way.</li><li><b style="color:var(--gold-bright);">Still true:</b> none of these fighters has published measured angles, so every fighter number is a training setting.</li></ul></div>
+</div>
+
+  </div>
+</div>
+<!-- ===== END FOLDER: STANCE ATLAS ===== -->
+
 
 
 
@@ -6956,5 +7583,59 @@
 })();
 </script>
 
+<script>
+(function(){
+  try{
+    var tabs=document.querySelectorAll('.at-day-tab');
+    var panels=document.querySelectorAll('.at-panel');
+    Array.prototype.forEach.call(tabs,function(t){
+      t.addEventListener('click',function(e){
+        e.preventDefault();
+        var k=t.getAttribute('data-atpanel');
+        Array.prototype.forEach.call(tabs,function(x){x.classList.toggle('active',x===t);});
+        Array.prototype.forEach.call(panels,function(p){p.style.display=(p.getAttribute('data-atpanel')===k)?'block':'none';});
+      });
+    });
+    var S=document.getElementById('atS'),L=document.getElementById('atL'),U=document.getElementById('atU'),out=document.getElementById('atOut');
+    if(!S||!L||!U||!out){return;}
+    var prevUnit=U.value;
+    function n1(v){return Math.round(v*10)/10;}
+    function f(vin,u){return (u==='cm'?n1(vin*2.54)+' cm':n1(vin)+' in');}
+    function r(a,b,u){return (u==='cm'?n1(a*2.54)+'–'+n1(b*2.54)+' cm':n1(a)+'–'+n1(b)+' in');}
+    function row(label,val){return '<div class="at-row"><b>'+label+'</b><span>'+val+'</span></div>';}
+    function calc(){
+      var u=U.value,s=parseFloat(S.value),l=parseFloat(L.value);
+      if(!(s>0)||!(l>0)){out.innerHTML=row('Enter both measurements','shoulder width and foot length');return;}
+      if(u==='cm'){s=s/2.54;l=l/2.54;}
+      var h='';
+      h+=row('Gap · standard (1.0× shoulders)',f(s,u));
+      h+=row('Gap · narrow-mobile (0.8–1.0×)',r(0.8*s,s,u));
+      h+=row('Gap · wide-stable (1.2–1.4×)',r(1.2*s,1.4*s,u));
+      h+=row('Stagger · heel–toe line',f(l*Math.SQRT1_2,u));
+      h+=row('Stagger · medium (1.0–1.4 foot lengths)',r(l,1.4*l,u));
+      h+=row('Stagger · long (1.5–2.0 foot lengths)',r(1.5*l,2*l,u));
+      h+=row('Rear heel lift',r(1,2,u));
+      h+=row('Lead toe in','15–30°');
+      h+=row('Rear toe out','40–50°');
+      h+=row('Shoulders · hips','35–45° · 20–30°');
+      out.innerHTML=h;
+    }
+    U.addEventListener('change',function(){
+      var nu=U.value;
+      if(nu!==prevUnit){
+        var s=parseFloat(S.value),l=parseFloat(L.value);
+        if(s>0){S.value=(nu==='cm')?n1(s*2.54):n1(s/2.54);}
+        if(l>0){L.value=(nu==='cm')?n1(l*2.54):n1(l/2.54);}
+        prevUnit=nu;
+      }
+      calc();
+    });
+    S.addEventListener('input',calc);
+    L.addEventListener('input',calc);
+    calc();
+  }catch(err){ if(window.console){console.error('stance atlas script error',err);} }
+})();
+
+</script>
 </body>
 </html>
